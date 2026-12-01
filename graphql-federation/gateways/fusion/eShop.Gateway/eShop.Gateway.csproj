@@ -12,6 +12,9 @@
   <PropertyGroup>
     <RootNamespace>eShop.Gateway</RootNamespace>
     <IsAotCompatible>true</IsAotCompatible>
+    <!-- The gateway needs no culture data, so the runtime does not load ICU. The Native AOT
+         web API template and the Nitro Router run the same way. -->
+    <InvariantGlobalization>true</InvariantGlobalization>
   </PropertyGroup>
 
   <ItemGroup>
