@@ -8,6 +8,10 @@ limits:
 subgraphs:
   all:
     http:
+      # By default the router replaces every subgraph connection after 2 minutes to pick up DNS changes.
+      # The subgraphs of the benchmark have fixed addresses, so the router keeps its connections.
+      connectionPool:
+        lifetime: 24h
       propagateHeaders:
         - Authorization
 
