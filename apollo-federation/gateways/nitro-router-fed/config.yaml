@@ -8,6 +8,8 @@ limits:
 subgraphs:
   all:
     http:
+      connectionPool:
+        lifetime: 1h
       propagateHeaders:
         - Authorization
 
