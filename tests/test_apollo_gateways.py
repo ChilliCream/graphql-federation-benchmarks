@@ -12,7 +12,7 @@ import unittest
 REPO_ROOT = Path(__file__).resolve().parents[1]
 GATEWAYS = REPO_ROOT / "apollo-federation" / "gateways"
 ROUTER_VERSIONS = {
-    "apollo-router": "v2.19.1",
+    "apollo-router": "v2.19.2",
 }
 ROUTER_GATEWAYS = (*ROUTER_VERSIONS, "apollo-router-nightly")
 
@@ -22,12 +22,12 @@ class ApolloGatewayTests(unittest.TestCase):
         directory = GATEWAYS / "apollo-gateway"
         package = json.loads((directory / "package.json").read_text())
         lock = json.loads((directory / "package-lock.json").read_text())
-        self.assertEqual(package["dependencies"]["@apollo/gateway"], "2.14.4")
+        self.assertEqual(package["dependencies"]["@apollo/gateway"], "2.14.5")
         self.assertEqual(lock["packages"][""]["dependencies"], package["dependencies"])
         for name in ("gateway", "composition", "federation-internals", "query-graphs", "query-planner"):
             with self.subTest(package=name):
                 entry = lock["packages"][f"node_modules/@apollo/{name}"]
-                self.assertEqual(entry["version"], "2.14.4")
+                self.assertEqual(entry["version"], "2.14.5")
                 self.assertTrue(entry["integrity"])
         for dependency, version in package["dependencies"].items():
             with self.subTest(dependency=dependency):

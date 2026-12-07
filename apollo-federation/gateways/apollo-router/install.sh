@@ -2,6 +2,6 @@
 set -Eeuo pipefail
 
 # https://github.com/apollographql/router/releases
-VERSION="v2.19.1"
+VERSION="v2.19.2"
 curl -sSL "https://router.apollo.dev/download/nix/${VERSION}" | sh
 echo "$VERSION" > version.txt
