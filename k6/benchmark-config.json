@@ -293,17 +293,17 @@
       "variants": [
         {
           "id": "nitro-router",
+          "preview": true,
           "path": "graphql-federation/gateways/nitro-router",
           "language": "C#",
-          "runtime": ".NET",
-          "channel": "preview"
+          "runtime": ".NET"
         },
         {
           "id": "nitro-router-fed",
+          "preview": true,
           "path": "apollo-federation/gateways/nitro-router-fed",
           "language": "C#",
-          "runtime": ".NET",
-          "channel": "preview"
+          "runtime": ".NET"
         }
       ]
     },

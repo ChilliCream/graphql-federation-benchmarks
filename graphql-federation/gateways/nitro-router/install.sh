@@ -3,7 +3,8 @@ set -Eeuo pipefail
 
 # Nitro Router is released with the HotChocolate version numbers: every
 # HotChocolate GitHub release carries a native AOT nitro-router binary per
-# platform. The benchmark always runs the latest HotChocolate preview on NuGet.
+# platform. The benchmark always runs the newest HotChocolate version on NuGet,
+# release or preview.
 VERSION="$(curl -fsSL "https://api.nuget.org/v3-flatcontainer/hotchocolate.aspnetcore/index.json" \
   | python3 -I -c '
 import json, sys
@@ -11,23 +12,25 @@ import json, sys
 
 def key(version):
     core, _, pre = version.partition("-")
-    # SemVer 2.0: numeric prerelease identifiers rank below alphanumeric ones
-    # and compare numerically.
+    # SemVer 2.0: a release ranks above its prereleases, and numeric
+    # prerelease identifiers rank below alphanumeric ones and compare
+    # numerically.
     return (
         tuple(int(part) for part in core.split(".")),
+        not pre,
         tuple((0, int(i), "") if i.isdigit() else (1, 0, i) for i in pre.split(".")),
     )
 
 
-previews = [
+versions = [
     v for v in json.load(sys.stdin).get("versions", [])
-    if "-" in v and all(part.isdigit() for part in v.partition("-")[0].split("."))
+    if all(part.isdigit() for part in v.partition("-")[0].split("."))
 ]
-if previews:
-    print(max(previews, key=key))
+if versions:
+    print(max(versions, key=key))
 ')"
 if [[ -z "$VERSION" ]]; then
-  echo "ERROR: could not determine the latest HotChocolate preview version"
+  echo "ERROR: could not determine the latest HotChocolate version"
   exit 1
 fi
 
