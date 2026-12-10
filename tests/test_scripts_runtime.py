@@ -11,9 +11,11 @@ import os
 import re
 import shutil
 import subprocess
+import tarfile
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+import zipfile
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -1805,6 +1807,85 @@ class FusionGatewayStartScriptTests(unittest.TestCase):
                 self.assertNotEqual(proc.returncode, 0)
                 self.assertIn(
                     "unknown BENCH_GATEWAY_AOT", proc.stdout + proc.stderr)
+
+
+class NitroRouterInstallTests(unittest.TestCase):
+    """Both Nitro Router install.sh scripts install the release binary of the
+    newest HotChocolate version on NuGet, run against a stubbed curl."""
+
+    GATEWAY_DIRS = (
+        "graphql-federation/gateways/nitro-router",
+        "apollo-federation/gateways/nitro-router-fed",
+    )
+
+    def install(self, gateway_dir, versions):
+        root = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, root, True)
+        for directory in self.GATEWAY_DIRS:
+            os.makedirs(os.path.join(root, directory))
+            shutil.copy(os.path.join(REPO_ROOT, directory, "install.sh"), os.path.join(root, directory))
+
+        fixtures = os.path.join(root, "fixtures")
+        os.makedirs(fixtures)
+        with open(os.path.join(fixtures, "index.json"), "w", encoding="utf-8") as fh:
+            json.dump({"versions": versions}, fh)
+        binary = os.path.join(fixtures, "nitro-router")
+        with open(binary, "w", encoding="utf-8") as fh:
+            fh.write("#!/bin/sh\n")
+        with tarfile.open(os.path.join(fixtures, "nitro-router.tar.gz"), "w:gz") as archive:
+            archive.add(binary, arcname="nitro-router")
+        with zipfile.ZipFile(os.path.join(fixtures, "nitro-router.zip"), "w") as archive:
+            archive.write(binary, arcname="nitro-router")
+
+        bindir = os.path.join(root, "bin")
+        os.makedirs(bindir)
+        with open(os.path.join(bindir, "curl"), "w", encoding="utf-8") as fh:
+            fh.write(
+                "#!/usr/bin/env bash\n"
+                "set -eu\n"
+                'out=""\n'
+                'url=""\n'
+                "while [ $# -gt 0 ]; do\n"
+                '  case "$1" in\n'
+                '    -o) out="$2"; shift 2 ;;\n'
+                "    -*) shift ;;\n"
+                '    *) url="$1"; shift ;;\n'
+                "  esac\n"
+                "done\n"
+                'case "$url" in\n'
+                f'  https://api.nuget.org/*) cat "{fixtures}/index.json" ;;\n'
+                f'  *.zip) cp "{fixtures}/nitro-router.zip" "$out" ;;\n'
+                f'  *) cp "{fixtures}/nitro-router.tar.gz" "$out" ;;\n'
+                "esac\n"
+            )
+        os.chmod(os.path.join(bindir, "curl"), 0o755)
+
+        env = dict(os.environ)
+        env["PATH"] = bindir + os.pathsep + env["PATH"]
+        workdir = os.path.join(root, gateway_dir)
+        proc = subprocess.run(
+            ["bash", "install.sh"], cwd=workdir, capture_output=True, text=True, timeout=60, env=env
+        )
+        return proc, workdir
+
+    def assert_installed(self, versions, expected):
+        for gateway_dir in self.GATEWAY_DIRS:
+            with self.subTest(gateway=gateway_dir):
+                proc, workdir = self.install(gateway_dir, versions)
+                self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+                with open(os.path.join(workdir, "version.txt"), encoding="utf-8") as fh:
+                    self.assertEqual(fh.read(), expected + "\n")
+                self.assertTrue(os.access(os.path.join(workdir, "nitro-router"), os.X_OK))
+
+    def test_release_newer_than_its_prereleases_is_installed(self):
+        self.assert_installed(
+            ["16.7.0", "16.8.0-p.31", "16.8.0-rc.1", "16.8.0", "16.8.1"], "16.8.1"
+        )
+
+    def test_preview_ahead_of_latest_release_is_installed(self):
+        self.assert_installed(
+            ["16.8.0", "16.8.1", "16.9.0-p.9", "16.9.0-p.10"], "16.9.0-p.10"
+        )
 
 
 if __name__ == "__main__":

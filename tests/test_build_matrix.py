@@ -340,7 +340,7 @@ class BuildMatrixTests(unittest.TestCase):
                     by_name[nightly]["display_name"],
                     f"{nightly} 16.6.8 (HotChocolate subgraphs)",
                 )
-        # Non-fusion gateways ignore the pin; Nitro Router always runs the latest preview.
+        # Non-fusion gateways ignore the pin; Nitro Router always runs the newest HotChocolate version.
         for gateway in ("cosmo", "nitro-router", "nitro-router-fed"):
             self.assertNotIn("version", by_name[gateway])
         self.assertEqual(
@@ -632,7 +632,7 @@ class ConfigTests(unittest.TestCase):
         )
         self.assertEqual(
             {v["id"]: v["preview"] for v in MATRIX.VARIANTS if "preview" in v},
-            {"feddi-gateway": True},
+            {"nitro-router": True, "nitro-router-fed": True, "feddi-gateway": True},
         )
 
     def test_fusion_variants_only_target_dotnet_11(self):
