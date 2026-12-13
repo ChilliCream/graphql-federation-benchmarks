@@ -5,7 +5,7 @@
     "start": "hive-gateway supergraph supergraph.graphql --jit"
   },
   "dependencies": {
-    "@graphql-hive/gateway": "3.0.1",
+    "@graphql-hive/gateway": "3.1.0",
     "graphql": "16.15.0"
   }
 }
