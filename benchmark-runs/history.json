@@ -1,7 +1,7 @@
 {
   "latestRun": {
-    "number": 524,
-    "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/48646911421"
+    "number": 526,
+    "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082"
   },
   "gateways": [
     {
@@ -44,7 +44,7 @@
         },
         {
           "id": "apollo-router-nightly",
-          "version": "3.0.0-preview.1-nightly.8bed4f1f",
+          "version": "3.0.0-preview.1-nightly.951e41e1",
           "label": "Apollo Router Nightly",
           "preview": true,
           "composition": "apollo-federation",
@@ -6051,6 +6051,74 @@
                 "avgUtilizationPercent": 99.9,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "2.14.5",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 278,
+                "bestRps": 278,
+                "worstRps": 276,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  277,
+                  278,
+                  278,
+                  276,
+                  278
+                ]
+              },
+              "latencyMs": {
+                "avg": 178.242,
+                "min": 7.278,
+                "med": 177.035,
+                "p90": 191.56,
+                "p95": 195.286,
+                "p99_9": 265.819,
+                "max": 374.383
+              },
+              "requests": {
+                "total": 167393,
+                "successful": 167393,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2126992
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -11409,6 +11477,70 @@
                 "avgUtilizationPercent": 100.0,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "2.19.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 561,
+                "bestRps": 562,
+                "worstRps": 560,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  562,
+                  561,
+                  560,
+                  560,
+                  561
+                ]
+              },
+              "latencyMs": {
+                "avg": 88.428,
+                "min": 4.069,
+                "med": 87.84,
+                "p90": 108.831,
+                "p95": 115.328,
+                "p99_9": 147.717,
+                "max": 323.245
+              },
+              "requests": {
+                "total": 337718,
+                "successful": 337718,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 185004
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -12373,6 +12505,70 @@
               },
               "cpu": {
                 "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "3.0.0-preview.1-nightly.951e41e1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 512,
+                "bestRps": 514,
+                "worstRps": 510,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  512,
+                  511,
+                  510,
+                  512,
+                  514
+                ]
+              },
+              "latencyMs": {
+                "avg": 96.931,
+                "min": 4.302,
+                "med": 96.212,
+                "p90": 121.108,
+                "p95": 128.918,
+                "p99_9": 166.552,
+                "max": 320.986
+              },
+              "requests": {
+                "total": 308214,
+                "successful": 308214,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 186184
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
                 "maxUtilizationPercent": 100.0
               }
             }
@@ -15678,6 +15874,74 @@
               },
               "cpu": {
                 "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "3.2.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Scala"
+                },
+                "runtime": {
+                  "name": "JVM",
+                  "version": "25.0.5"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1860,
+                "bestRps": 1863,
+                "worstRps": 1859,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  1863,
+                  1863,
+                  1860,
+                  1859,
+                  1860
+                ]
+              },
+              "latencyMs": {
+                "avg": 26.606,
+                "min": 1.632,
+                "med": 25.902,
+                "p90": 37.269,
+                "p95": 40.964,
+                "p99_9": 59.722,
+                "max": 290.728
+              },
+              "requests": {
+                "total": 1118452,
+                "successful": 1118452,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 6662532
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
                 "maxUtilizationPercent": 100.0
               }
             }
@@ -21281,6 +21545,73 @@
                 "avgUtilizationPercent": 99.7,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "0.382.0",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Go"
+                },
+                "runtime": {
+                  "name": "Go"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1542,
+                "bestRps": 1543,
+                "worstRps": 1541,
+                "cvPercent": 0.0,
+                "runsRps": [
+                  1542,
+                  1542,
+                  1543,
+                  1541,
+                  1542
+                ]
+              },
+              "latencyMs": {
+                "avg": 32.157,
+                "min": 1.841,
+                "med": 31.256,
+                "p90": 47.076,
+                "p95": 52.143,
+                "p99_9": 76.568,
+                "max": 274.593
+              },
+              "requests": {
+                "total": 926757,
+                "successful": 926757,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 176308
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.7,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -26637,6 +26968,70 @@
               },
               "cpu": {
                 "avgUtilizationPercent": 99.0,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "0.53.5",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1956,
+                "bestRps": 1959,
+                "worstRps": 1932,
+                "cvPercent": 0.6,
+                "runsRps": [
+                  1959,
+                  1932,
+                  1951,
+                  1956,
+                  1957
+                ]
+              },
+              "latencyMs": {
+                "avg": 25.289,
+                "min": 1.643,
+                "med": 25.07,
+                "p90": 29.932,
+                "p95": 31.477,
+                "p99_9": 39.842,
+                "max": 285.809
+              },
+              "requests": {
+                "total": 1172617,
+                "successful": 1172617,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 99172
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
                 "maxUtilizationPercent": 100.0
               }
             }
@@ -32282,6 +32677,74 @@
               },
               "memory": {
                 "peakRssKiB": 3255616
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.7,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "3.0.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 312,
+                "bestRps": 313,
+                "worstRps": 309,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  309,
+                  312,
+                  313,
+                  313,
+                  312
+                ]
+              },
+              "latencyMs": {
+                "avg": 158.506,
+                "min": 5.022,
+                "med": 140.733,
+                "p90": 182.115,
+                "p95": 203.673,
+                "p99_9": 667.007,
+                "max": 719.507
+              },
+              "requests": {
+                "total": 188189,
+                "successful": 188189,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 3371344
               },
               "cpu": {
                 "avgUtilizationPercent": 99.7,
@@ -37935,6 +38398,74 @@
                 "avgUtilizationPercent": 99.8,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "3.0.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 610,
+                "bestRps": 612,
+                "worstRps": 608,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  608,
+                  610,
+                  611,
+                  612,
+                  610
+                ]
+              },
+              "latencyMs": {
+                "avg": 81.302,
+                "min": 3.288,
+                "med": 77.307,
+                "p90": 99.731,
+                "p95": 114.541,
+                "p99_9": 246.581,
+                "max": 313.04
+              },
+              "requests": {
+                "total": 367457,
+                "successful": 367457,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2777836
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -43293,6 +43824,70 @@
                 "avgUtilizationPercent": 90.8,
                 "maxUtilizationPercent": 95.2
               }
+            },
+            {
+              "version": "0.3.27",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5404,
+                "bestRps": 5428,
+                "worstRps": 5384,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5411,
+                  5395,
+                  5404,
+                  5384,
+                  5428
+                ]
+              },
+              "latencyMs": {
+                "avg": 9.033,
+                "min": 0.747,
+                "med": 8.043,
+                "p90": 14.245,
+                "p95": 17.898,
+                "p99_9": 29.742,
+                "max": 275.373
+              },
+              "requests": {
+                "total": 3244959,
+                "successful": 3244959,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 85008
+              },
+              "cpu": {
+                "avgUtilizationPercent": 88.0,
+                "maxUtilizationPercent": 93.5
+              }
             }
           ]
         },
@@ -44258,6 +44853,70 @@
               "cpu": {
                 "avgUtilizationPercent": 89.4,
                 "maxUtilizationPercent": 94.8
+              }
+            },
+            {
+              "version": "0.3.27-nightly.4301bc25",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5259,
+                "bestRps": 5268,
+                "worstRps": 5251,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  5259,
+                  5268,
+                  5251,
+                  5252,
+                  5268
+                ]
+              },
+              "latencyMs": {
+                "avg": 9.288,
+                "min": 0.761,
+                "med": 8.408,
+                "p90": 14.293,
+                "p95": 17.982,
+                "p99_9": 29.658,
+                "max": 281.971
+              },
+              "requests": {
+                "total": 3158259,
+                "successful": 3158259,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 83892
+              },
+              "cpu": {
+                "avgUtilizationPercent": 91.3,
+                "maxUtilizationPercent": 96.5
               }
             }
           ]
@@ -47425,6 +48084,81 @@
               },
               "cpu": {
                 "avgUtilizationPercent": 79.5,
+                "maxUtilizationPercent": 88.2
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5990,
+                "bestRps": 6016,
+                "worstRps": 5951,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  5951,
+                  6016,
+                  5988,
+                  5990,
+                  5991
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.134,
+                "min": 0.6,
+                "med": 7.17,
+                "p90": 13.92,
+                "p95": 17.03,
+                "p99_9": 29.979,
+                "max": 259.6
+              },
+              "requests": {
+                "total": 3594751,
+                "successful": 3594751,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 356868
+              },
+              "cpu": {
+                "avgUtilizationPercent": 78.2,
                 "maxUtilizationPercent": 88.2
               }
             }
@@ -53631,6 +54365,86 @@
                 "avgUtilizationPercent": 84.0,
                 "maxUtilizationPercent": 93.2
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  },
+                  {
+                    "id": "aot",
+                    "name": "AOT",
+                    "description": "Native AOT publish."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5975,
+                "bestRps": 6010,
+                "worstRps": 5947,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  5947,
+                  6008,
+                  6010,
+                  5975,
+                  5958
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.154,
+                "min": 0.641,
+                "med": 7.176,
+                "p90": 13.855,
+                "p95": 17.091,
+                "p99_9": 30.133,
+                "max": 279.422
+              },
+              "requests": {
+                "total": 3590240,
+                "successful": 3590240,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 85508
+              },
+              "cpu": {
+                "avgUtilizationPercent": 79.5,
+                "maxUtilizationPercent": 87.7
+              }
             }
           ]
         },
@@ -56798,6 +57612,81 @@
               "cpu": {
                 "avgUtilizationPercent": 73.3,
                 "maxUtilizationPercent": 81.8
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5997,
+                "bestRps": 6016,
+                "worstRps": 5969,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5997,
+                  6016,
+                  6006,
+                  5969,
+                  5991
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.128,
+                "min": 0.64,
+                "med": 7.192,
+                "p90": 13.626,
+                "p95": 16.824,
+                "p99_9": 29.465,
+                "max": 262.668
+              },
+              "requests": {
+                "total": 3599997,
+                "successful": 3599997,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 337980
+              },
+              "cpu": {
+                "avgUtilizationPercent": 76.9,
+                "maxUtilizationPercent": 85.9
               }
             }
           ]
@@ -60177,6 +61066,86 @@
                 "avgUtilizationPercent": 78.7,
                 "maxUtilizationPercent": 88.5
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  },
+                  {
+                    "id": "aot",
+                    "name": "AOT",
+                    "description": "Native AOT publish."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5995,
+                "bestRps": 6012,
+                "worstRps": 5966,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  6012,
+                  5974,
+                  5966,
+                  5995,
+                  6002
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.13,
+                "min": 0.627,
+                "med": 7.187,
+                "p90": 13.721,
+                "p95": 16.917,
+                "p99_9": 29.808,
+                "max": 295.111
+              },
+              "requests": {
+                "total": 3596363,
+                "successful": 3596363,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 84608
+              },
+              "cpu": {
+                "avgUtilizationPercent": 80.5,
+                "maxUtilizationPercent": 88.6
+              }
             }
           ]
         },
@@ -60987,6 +61956,73 @@
                 "avgUtilizationPercent": 83.4,
                 "maxUtilizationPercent": 90.8
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5958,
+                "bestRps": 6033,
+                "worstRps": 5942,
+                "cvPercent": 0.6,
+                "runsRps": [
+                  6033,
+                  5992,
+                  5946,
+                  5958,
+                  5942
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.179,
+                "min": 0.631,
+                "med": 7.199,
+                "p90": 13.863,
+                "p95": 17.177,
+                "p99_9": 30.492,
+                "max": 257.583
+              },
+              "requests": {
+                "total": 3587093,
+                "successful": 3587093,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 113980
+              },
+              "cpu": {
+                "avgUtilizationPercent": 81.4,
+                "maxUtilizationPercent": 90.3
+              }
             }
           ]
         },
@@ -61796,6 +62832,73 @@
               "cpu": {
                 "avgUtilizationPercent": 80.0,
                 "maxUtilizationPercent": 87.6
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5990,
+                "bestRps": 5999,
+                "worstRps": 5986,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  5990,
+                  5995,
+                  5999,
+                  5986,
+                  5987
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.139,
+                "min": 0.643,
+                "med": 7.197,
+                "p90": 13.608,
+                "p95": 16.91,
+                "p99_9": 29.521,
+                "max": 220.303
+              },
+              "requests": {
+                "total": 3597386,
+                "successful": 3597386,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 107240
+              },
+              "cpu": {
+                "avgUtilizationPercent": 83.1,
+                "maxUtilizationPercent": 90.1
               }
             }
           ]
@@ -65101,6 +66204,74 @@
               "cpu": {
                 "avgUtilizationPercent": 91.7,
                 "maxUtilizationPercent": 95.9
+              }
+            },
+            {
+              "version": "2026-11-22-1912",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Java"
+                },
+                "runtime": {
+                  "name": "JVM",
+                  "version": "25.0.5"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5563,
+                "bestRps": 5589,
+                "worstRps": 5480,
+                "cvPercent": 0.8,
+                "runsRps": [
+                  5541,
+                  5589,
+                  5480,
+                  5582,
+                  5563
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.773,
+                "min": 0.657,
+                "med": 7.696,
+                "p90": 14.549,
+                "p95": 18.096,
+                "p99_9": 31.081,
+                "max": 266.891
+              },
+              "requests": {
+                "total": 3333074,
+                "successful": 3333074,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2363828
+              },
+              "cpu": {
+                "avgUtilizationPercent": 92.0,
+                "maxUtilizationPercent": 96.9
               }
             }
           ]
@@ -70805,6 +71976,74 @@
                 "avgUtilizationPercent": 99.8,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "2.14.5",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 273,
+                "bestRps": 274,
+                "worstRps": 271,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  274,
+                  273,
+                  271,
+                  273,
+                  271
+                ]
+              },
+              "latencyMs": {
+                "avg": 179.015,
+                "min": 21.891,
+                "med": 179.373,
+                "p90": 192.594,
+                "p95": 196.973,
+                "p99_9": 268.323,
+                "max": 304.249
+              },
+              "requests": {
+                "total": 166612,
+                "successful": 166612,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2101396
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -76163,6 +77402,70 @@
                 "avgUtilizationPercent": 99.8,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "2.19.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 559,
+                "bestRps": 560,
+                "worstRps": 558,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  560,
+                  559,
+                  559,
+                  559,
+                  558
+                ]
+              },
+              "latencyMs": {
+                "avg": 87.581,
+                "min": 19.756,
+                "med": 86.759,
+                "p90": 104.56,
+                "p95": 110.213,
+                "p99_9": 137.018,
+                "max": 322.45
+              },
+              "requests": {
+                "total": 341343,
+                "successful": 341343,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 183148
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -77124,6 +78427,70 @@
               },
               "memory": {
                 "peakRssKiB": 186484
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "3.0.0-preview.1-nightly.951e41e1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 554,
+                "bestRps": 555,
+                "worstRps": 554,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  554,
+                  554,
+                  555,
+                  554,
+                  554
+                ]
+              },
+              "latencyMs": {
+                "avg": 88.424,
+                "min": 19.747,
+                "med": 87.631,
+                "p90": 107.337,
+                "p95": 113.279,
+                "p99_9": 143.085,
+                "max": 298.147
+              },
+              "requests": {
+                "total": 338383,
+                "successful": 338383,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 182512
               },
               "cpu": {
                 "avgUtilizationPercent": 99.9,
@@ -80433,6 +81800,74 @@
               "cpu": {
                 "avgUtilizationPercent": 91.9,
                 "maxUtilizationPercent": 96.0
+              }
+            },
+            {
+              "version": "3.2.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Scala"
+                },
+                "runtime": {
+                  "name": "JVM",
+                  "version": "25.0.5"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1729,
+                "bestRps": 1735,
+                "worstRps": 1727,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  1735,
+                  1734,
+                  1728,
+                  1729,
+                  1727
+                ]
+              },
+              "latencyMs": {
+                "avg": 28.25,
+                "min": 17.406,
+                "med": 27.76,
+                "p90": 32.493,
+                "p95": 34.386,
+                "p99_9": 47.449,
+                "max": 290.365
+              },
+              "requests": {
+                "total": 1054535,
+                "successful": 1054535,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 6334588
+              },
+              "cpu": {
+                "avgUtilizationPercent": 91.6,
+                "maxUtilizationPercent": 95.1
               }
             }
           ]
@@ -86035,6 +87470,73 @@
                 "avgUtilizationPercent": 99.1,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "0.382.0",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Go"
+                },
+                "runtime": {
+                  "name": "Go"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1460,
+                "bestRps": 1461,
+                "worstRps": 1455,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  1455,
+                  1459,
+                  1461,
+                  1461,
+                  1460
+                ]
+              },
+              "latencyMs": {
+                "avg": 33.498,
+                "min": 17.806,
+                "med": 32.821,
+                "p90": 40.357,
+                "p95": 42.757,
+                "p99_9": 54.212,
+                "max": 302.421
+              },
+              "requests": {
+                "total": 889433,
+                "successful": 889433,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 167132
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.0,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -91392,6 +92894,70 @@
               "cpu": {
                 "avgUtilizationPercent": 78.3,
                 "maxUtilizationPercent": 83.5
+              }
+            },
+            {
+              "version": "0.53.5",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1592,
+                "bestRps": 1598,
+                "worstRps": 1583,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  1594,
+                  1583,
+                  1585,
+                  1592,
+                  1598
+                ]
+              },
+              "latencyMs": {
+                "avg": 30.672,
+                "min": 17.978,
+                "med": 30.303,
+                "p90": 35.413,
+                "p95": 36.985,
+                "p99_9": 44.73,
+                "max": 301.351
+              },
+              "requests": {
+                "total": 969249,
+                "successful": 969249,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 101452
+              },
+              "cpu": {
+                "avgUtilizationPercent": 80.8,
+                "maxUtilizationPercent": 84.8
               }
             }
           ]
@@ -97041,6 +98607,74 @@
                 "avgUtilizationPercent": 99.6,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "3.0.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 300,
+                "bestRps": 300,
+                "worstRps": 298,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  298,
+                  299,
+                  300,
+                  300,
+                  300
+                ]
+              },
+              "latencyMs": {
+                "avg": 163.735,
+                "min": 17.23,
+                "med": 150.521,
+                "p90": 194.472,
+                "p95": 210.26,
+                "p99_9": 682.645,
+                "max": 725.536
+              },
+              "requests": {
+                "total": 182293,
+                "successful": 182293,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 3298244
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -102617,6 +104251,74 @@
                 "avgUtilizationPercent": 99.8,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "3.0.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 606,
+                "bestRps": 607,
+                "worstRps": 602,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  606,
+                  606,
+                  602,
+                  605,
+                  607
+                ]
+              },
+              "latencyMs": {
+                "avg": 80.771,
+                "min": 20.236,
+                "med": 76.989,
+                "p90": 97.176,
+                "p95": 109.056,
+                "p99_9": 253.211,
+                "max": 346.29
+              },
+              "requests": {
+                "total": 369455,
+                "successful": 369455,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2769024
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -107975,6 +109677,70 @@
                 "avgUtilizationPercent": 59.2,
                 "maxUtilizationPercent": 63.6
               }
+            },
+            {
+              "version": "0.3.27",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3596,
+                "bestRps": 3643,
+                "worstRps": 3592,
+                "cvPercent": 0.6,
+                "runsRps": [
+                  3592,
+                  3592,
+                  3618,
+                  3643,
+                  3596
+                ]
+              },
+              "latencyMs": {
+                "avg": 13.593,
+                "min": 8.164,
+                "med": 13.142,
+                "p90": 16.702,
+                "p95": 18.028,
+                "p99_9": 25.697,
+                "max": 277.741
+              },
+              "requests": {
+                "total": 2181814,
+                "successful": 2181814,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 83508
+              },
+              "cpu": {
+                "avgUtilizationPercent": 58.9,
+                "maxUtilizationPercent": 62.8
+              }
             }
           ]
         },
@@ -108940,6 +110706,70 @@
               "cpu": {
                 "avgUtilizationPercent": 59.7,
                 "maxUtilizationPercent": 63.1
+              }
+            },
+            {
+              "version": "0.3.27-nightly.4301bc25",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3594,
+                "bestRps": 3622,
+                "worstRps": 3580,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  3594,
+                  3580,
+                  3622,
+                  3604,
+                  3592
+                ]
+              },
+              "latencyMs": {
+                "avg": 13.603,
+                "min": 8.061,
+                "med": 13.164,
+                "p90": 16.67,
+                "p95": 17.968,
+                "p99_9": 25.312,
+                "max": 280.03
+              },
+              "requests": {
+                "total": 2175995,
+                "successful": 2175995,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 82200
+              },
+              "cpu": {
+                "avgUtilizationPercent": 59.7,
+                "maxUtilizationPercent": 63.6
               }
             }
           ]
@@ -112108,6 +113938,81 @@
               "cpu": {
                 "avgUtilizationPercent": 52.4,
                 "maxUtilizationPercent": 55.8
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3952,
+                "bestRps": 3976,
+                "worstRps": 3935,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  3976,
+                  3962,
+                  3944,
+                  3935,
+                  3952
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.354,
+                "min": 7.508,
+                "med": 11.842,
+                "p90": 15.229,
+                "p95": 16.631,
+                "p99_9": 24.39,
+                "max": 291.385
+              },
+              "requests": {
+                "total": 2390264,
+                "successful": 2390264,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 357892
+              },
+              "cpu": {
+                "avgUtilizationPercent": 52.1,
+                "maxUtilizationPercent": 55.7
               }
             }
           ]
@@ -118313,6 +120218,86 @@
                 "avgUtilizationPercent": 54.6,
                 "maxUtilizationPercent": 58.4
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  },
+                  {
+                    "id": "aot",
+                    "name": "AOT",
+                    "description": "Native AOT publish."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3933,
+                "bestRps": 3936,
+                "worstRps": 3924,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  3934,
+                  3933,
+                  3936,
+                  3924,
+                  3928
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.41,
+                "min": 7.844,
+                "med": 11.888,
+                "p90": 15.34,
+                "p95": 16.763,
+                "p99_9": 24.239,
+                "max": 275.679
+              },
+              "requests": {
+                "total": 2376662,
+                "successful": 2376662,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 87636
+              },
+              "cpu": {
+                "avgUtilizationPercent": 55.5,
+                "maxUtilizationPercent": 59.1
+              }
             }
           ]
         },
@@ -121480,6 +123465,81 @@
               "cpu": {
                 "avgUtilizationPercent": 50.2,
                 "maxUtilizationPercent": 53.0
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3901,
+                "bestRps": 3909,
+                "worstRps": 3896,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  3905,
+                  3899,
+                  3896,
+                  3909,
+                  3901
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.517,
+                "min": 7.885,
+                "med": 12.032,
+                "p90": 15.412,
+                "p95": 16.73,
+                "p99_9": 24.095,
+                "max": 278.116
+              },
+              "requests": {
+                "total": 2359147,
+                "successful": 2359147,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 355980
+              },
+              "cpu": {
+                "avgUtilizationPercent": 51.5,
+                "maxUtilizationPercent": 55.1
               }
             }
           ]
@@ -124859,6 +126919,86 @@
                 "avgUtilizationPercent": 52.0,
                 "maxUtilizationPercent": 55.6
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  },
+                  {
+                    "id": "aot",
+                    "name": "AOT",
+                    "description": "Native AOT publish."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3908,
+                "bestRps": 3917,
+                "worstRps": 3897,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  3900,
+                  3908,
+                  3897,
+                  3915,
+                  3917
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.492,
+                "min": 7.885,
+                "med": 11.967,
+                "p90": 15.46,
+                "p95": 16.893,
+                "p99_9": 24.495,
+                "max": 288.664
+              },
+              "requests": {
+                "total": 2362521,
+                "successful": 2362521,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 85324
+              },
+              "cpu": {
+                "avgUtilizationPercent": 51.6,
+                "maxUtilizationPercent": 54.7
+              }
             }
           ]
         },
@@ -125669,6 +127809,73 @@
                 "avgUtilizationPercent": 55.2,
                 "maxUtilizationPercent": 58.5
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3953,
+                "bestRps": 3959,
+                "worstRps": 3937,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  3959,
+                  3937,
+                  3941,
+                  3957,
+                  3953
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.355,
+                "min": 7.845,
+                "med": 11.878,
+                "p90": 15.118,
+                "p95": 16.446,
+                "p99_9": 23.656,
+                "max": 273.964
+              },
+              "requests": {
+                "total": 2387750,
+                "successful": 2387750,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 123120
+              },
+              "cpu": {
+                "avgUtilizationPercent": 55.0,
+                "maxUtilizationPercent": 58.8
+              }
             }
           ]
         },
@@ -126478,6 +128685,73 @@
               "cpu": {
                 "avgUtilizationPercent": 55.4,
                 "maxUtilizationPercent": 58.7
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3922,
+                "bestRps": 3932,
+                "worstRps": 3897,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  3932,
+                  3922,
+                  3927,
+                  3920,
+                  3897
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.452,
+                "min": 7.928,
+                "med": 11.97,
+                "p90": 15.302,
+                "p95": 16.615,
+                "p99_9": 24.073,
+                "max": 295.602
+              },
+              "requests": {
+                "total": 2369864,
+                "successful": 2369864,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 115692
+              },
+              "cpu": {
+                "avgUtilizationPercent": 52.1,
+                "maxUtilizationPercent": 55.5
               }
             }
           ]
@@ -129783,6 +132057,74 @@
               "cpu": {
                 "avgUtilizationPercent": 63.7,
                 "maxUtilizationPercent": 78.8
+              }
+            },
+            {
+              "version": "2026-11-22-1912",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Java"
+                },
+                "runtime": {
+                  "name": "JVM",
+                  "version": "25.0.5"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 3902,
+                "bestRps": 3903,
+                "worstRps": 3880,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  3903,
+                  3902,
+                  3903,
+                  3880,
+                  3889
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.513,
+                "min": 8.017,
+                "med": 11.988,
+                "p90": 15.364,
+                "p95": 16.855,
+                "p99_9": 24.535,
+                "max": 278.036
+              },
+              "requests": {
+                "total": 2355452,
+                "successful": 2355452,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2368148
+              },
+              "cpu": {
+                "avgUtilizationPercent": 66.3,
+                "maxUtilizationPercent": 69.3
               }
             }
           ]
@@ -135487,6 +137829,74 @@
                 "avgUtilizationPercent": 99.8,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "2.14.5",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 239,
+                "bestRps": 240,
+                "worstRps": 238,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  239,
+                  238,
+                  239,
+                  240,
+                  239
+                ]
+              },
+              "latencyMs": {
+                "avg": 888.755,
+                "min": 7.49,
+                "med": 814.966,
+                "p90": 1802.76,
+                "p95": 1935.884,
+                "p99_9": 2610.063,
+                "max": 2997.501
+              },
+              "requests": {
+                "total": 76869,
+                "successful": 76869,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2438828
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -140845,6 +143255,70 @@
                 "avgUtilizationPercent": 99.9,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "2.19.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 495,
+                "bestRps": 496,
+                "worstRps": 495,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  495,
+                  496,
+                  495,
+                  495,
+                  495
+                ]
+              },
+              "latencyMs": {
+                "avg": 378.085,
+                "min": 3.937,
+                "med": 333.057,
+                "p90": 514.418,
+                "p95": 573.575,
+                "p99_9": 20688.366,
+                "max": 26961.619
+              },
+              "requests": {
+                "total": 155050,
+                "successful": 153169,
+                "failed": 1881
+              },
+              "memory": {
+                "peakRssKiB": 500672
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -141809,6 +144283,70 @@
               },
               "cpu": {
                 "avgUtilizationPercent": 99.7,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "3.0.0-preview.1-nightly.951e41e1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 495,
+                "bestRps": 499,
+                "worstRps": 493,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  493,
+                  495,
+                  495,
+                  499,
+                  495
+                ]
+              },
+              "latencyMs": {
+                "avg": 377.785,
+                "min": 4.128,
+                "med": 383.991,
+                "p90": 599.768,
+                "p95": 647.274,
+                "p99_9": 21618.463,
+                "max": 23555.432
+              },
+              "requests": {
+                "total": 155717,
+                "successful": 151428,
+                "failed": 4289
+              },
+              "memory": {
+                "peakRssKiB": 535196
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
                 "maxUtilizationPercent": 100.0
               }
             }
@@ -145111,6 +147649,74 @@
               },
               "memory": {
                 "peakRssKiB": 11402832
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "3.2.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Scala"
+                },
+                "runtime": {
+                  "name": "JVM",
+                  "version": "25.0.5"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1749,
+                "bestRps": 1753,
+                "worstRps": 1728,
+                "cvPercent": 0.6,
+                "runsRps": [
+                  1753,
+                  1749,
+                  1728,
+                  1750,
+                  1749
+                ]
+              },
+              "latencyMs": {
+                "avg": 131.499,
+                "min": 1.636,
+                "med": 105.3,
+                "p90": 277.728,
+                "p95": 338.607,
+                "p99_9": 610.947,
+                "max": 824.83
+              },
+              "requests": {
+                "total": 536108,
+                "successful": 536108,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 11493264
               },
               "cpu": {
                 "avgUtilizationPercent": 99.8,
@@ -150717,6 +153323,73 @@
                 "avgUtilizationPercent": 99.8,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "0.382.0",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Go"
+                },
+                "runtime": {
+                  "name": "Go"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 1390,
+                "bestRps": 1391,
+                "worstRps": 1389,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  1391,
+                  1389,
+                  1390,
+                  1391,
+                  1390
+                ]
+              },
+              "latencyMs": {
+                "avg": 164.818,
+                "min": 1.824,
+                "med": 163.202,
+                "p90": 312.504,
+                "p95": 333.597,
+                "p99_9": 394.622,
+                "max": 437.699
+              },
+              "requests": {
+                "total": 427685,
+                "successful": 427685,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 583768
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -156070,6 +158743,70 @@
               },
               "memory": {
                 "peakRssKiB": 201388
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "version": "0.53.5",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 2280,
+                "bestRps": 2290,
+                "worstRps": 2068,
+                "cvPercent": 4.2,
+                "runsRps": [
+                  2068,
+                  2280,
+                  2290,
+                  2242,
+                  2290
+                ]
+              },
+              "latencyMs": {
+                "avg": 99.033,
+                "min": 0.258,
+                "med": 96.979,
+                "p90": 156.397,
+                "p95": 169.476,
+                "p99_9": 2321.205,
+                "max": 14481.76
+              },
+              "requests": {
+                "total": 686462,
+                "successful": 391335,
+                "failed": 295127
+              },
+              "memory": {
+                "peakRssKiB": 204580
               },
               "cpu": {
                 "avgUtilizationPercent": 99.9,
@@ -161723,6 +164460,74 @@
                 "avgUtilizationPercent": 99.6,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "3.0.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 295,
+                "bestRps": 297,
+                "worstRps": 293,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  293,
+                  294,
+                  297,
+                  295,
+                  295
+                ]
+              },
+              "latencyMs": {
+                "avg": 736.669,
+                "min": 4.98,
+                "med": 674.978,
+                "p90": 1468.448,
+                "p95": 1652.671,
+                "p99_9": 2781.71,
+                "max": 3305.234
+              },
+              "requests": {
+                "total": 93280,
+                "successful": 93280,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 3326388
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.6,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -167371,6 +170176,74 @@
                 "avgUtilizationPercent": 99.7,
                 "maxUtilizationPercent": 100.0
               }
+            },
+            {
+              "version": "3.0.1",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "TypeScript"
+                },
+                "runtime": {
+                  "name": "Node.js",
+                  "version": "24.21.0"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 553,
+                "bestRps": 555,
+                "worstRps": 549,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  549,
+                  554,
+                  555,
+                  550,
+                  553
+                ]
+              },
+              "latencyMs": {
+                "avg": 405.522,
+                "min": 3.038,
+                "med": 364.98,
+                "p90": 814.899,
+                "p95": 892.799,
+                "p99_9": 1309.635,
+                "max": 1761.939
+              },
+              "requests": {
+                "total": 171841,
+                "successful": 171841,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2857956
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.7,
+                "maxUtilizationPercent": 100.0
+              }
             }
           ]
         },
@@ -172729,6 +175602,70 @@
                 "avgUtilizationPercent": 83.5,
                 "maxUtilizationPercent": 91.9
               }
+            },
+            {
+              "version": "0.3.27",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 4572,
+                "bestRps": 4610,
+                "worstRps": 4561,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  4580,
+                  4572,
+                  4610,
+                  4563,
+                  4561
+                ]
+              },
+              "latencyMs": {
+                "avg": 49.475,
+                "min": 0.707,
+                "med": 41.726,
+                "p90": 105.163,
+                "p95": 130.435,
+                "p99_9": 183.285,
+                "max": 264.301
+              },
+              "requests": {
+                "total": 1388783,
+                "successful": 1388783,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 123988
+              },
+              "cpu": {
+                "avgUtilizationPercent": 85.6,
+                "maxUtilizationPercent": 92.8
+              }
             }
           ]
         },
@@ -173694,6 +176631,70 @@
               "cpu": {
                 "avgUtilizationPercent": 87.5,
                 "maxUtilizationPercent": 96.9
+              }
+            },
+            {
+              "version": "0.3.27-nightly.4301bc25",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Rust"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 4776,
+                "bestRps": 4784,
+                "worstRps": 4702,
+                "cvPercent": 0.7,
+                "runsRps": [
+                  4783,
+                  4702,
+                  4775,
+                  4784,
+                  4776
+                ]
+              },
+              "latencyMs": {
+                "avg": 47.136,
+                "min": 0.696,
+                "med": 39.649,
+                "p90": 100.067,
+                "p95": 124.647,
+                "p99_9": 176.746,
+                "max": 268.019
+              },
+              "requests": {
+                "total": 1445942,
+                "successful": 1445942,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 129920
+              },
+              "cpu": {
+                "avgUtilizationPercent": 85.0,
+                "maxUtilizationPercent": 93.1
               }
             }
           ]
@@ -176862,6 +179863,81 @@
               "cpu": {
                 "avgUtilizationPercent": 66.0,
                 "maxUtilizationPercent": 77.9
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5080,
+                "bestRps": 5090,
+                "worstRps": 5010,
+                "cvPercent": 0.7,
+                "runsRps": [
+                  5074,
+                  5010,
+                  5080,
+                  5090,
+                  5088
+                ]
+              },
+              "latencyMs": {
+                "avg": 43.787,
+                "min": 0.572,
+                "med": 37.727,
+                "p90": 89.4,
+                "p95": 109.897,
+                "p99_9": 166.314,
+                "max": 263.072
+              },
+              "requests": {
+                "total": 1534589,
+                "successful": 1534589,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 373896
+              },
+              "cpu": {
+                "avgUtilizationPercent": 67.9,
+                "maxUtilizationPercent": 80.0
               }
             }
           ]
@@ -183067,6 +186143,86 @@
                 "avgUtilizationPercent": 70.4,
                 "maxUtilizationPercent": 81.0
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  },
+                  {
+                    "id": "aot",
+                    "name": "AOT",
+                    "description": "Native AOT publish."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5044,
+                "bestRps": 5058,
+                "worstRps": 5021,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5058,
+                  5051,
+                  5021,
+                  5030,
+                  5044
+                ]
+              },
+              "latencyMs": {
+                "avg": 43.595,
+                "min": 0.568,
+                "med": 37.172,
+                "p90": 89.161,
+                "p95": 112.19,
+                "p99_9": 166.512,
+                "max": 314.764
+              },
+              "requests": {
+                "total": 1526407,
+                "successful": 1526407,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 104404
+              },
+              "cpu": {
+                "avgUtilizationPercent": 65.9,
+                "maxUtilizationPercent": 76.4
+              }
             }
           ]
         },
@@ -186234,6 +189390,81 @@
               "cpu": {
                 "avgUtilizationPercent": 60.8,
                 "maxUtilizationPercent": 71.1
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5134,
+                "bestRps": 5150,
+                "worstRps": 5022,
+                "cvPercent": 1.0,
+                "runsRps": [
+                  5134,
+                  5022,
+                  5087,
+                  5150,
+                  5144
+                ]
+              },
+              "latencyMs": {
+                "avg": 42.849,
+                "min": 0.564,
+                "med": 36.523,
+                "p90": 88.025,
+                "p95": 108.85,
+                "p99_9": 164.09,
+                "max": 318.003
+              },
+              "requests": {
+                "total": 1546606,
+                "successful": 1546606,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 370104
+              },
+              "cpu": {
+                "avgUtilizationPercent": 62.4,
+                "maxUtilizationPercent": 72.2
               }
             }
           ]
@@ -189613,6 +192844,86 @@
                 "avgUtilizationPercent": 70.7,
                 "maxUtilizationPercent": 84.1
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET",
+                  "version": "11.0.0-rc.3.26522.148"
+                },
+                "features": [
+                  {
+                    "id": "runtime-async",
+                    "name": "Runtime Async",
+                    "description": "C# async methods compiled to runtime-async."
+                  },
+                  {
+                    "id": "aot",
+                    "name": "AOT",
+                    "description": "Native AOT publish."
+                  }
+                ]
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 5023,
+                "bestRps": 5035,
+                "worstRps": 4996,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5035,
+                  5034,
+                  5023,
+                  5009,
+                  4996
+                ]
+              },
+              "latencyMs": {
+                "avg": 43.928,
+                "min": 0.596,
+                "med": 37.651,
+                "p90": 90.924,
+                "p95": 111.836,
+                "p99_9": 167.292,
+                "max": 316.227
+              },
+              "requests": {
+                "total": 1520210,
+                "successful": 1520210,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 102396
+              },
+              "cpu": {
+                "avgUtilizationPercent": 64.0,
+                "maxUtilizationPercent": 73.7
+              }
             }
           ]
         },
@@ -190423,6 +193734,73 @@
                 "avgUtilizationPercent": 69.8,
                 "maxUtilizationPercent": 82.7
               }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 4973,
+                "bestRps": 5008,
+                "worstRps": 4966,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  4973,
+                  4993,
+                  4966,
+                  5008,
+                  4973
+                ]
+              },
+              "latencyMs": {
+                "avg": 44.82,
+                "min": 0.591,
+                "med": 38.163,
+                "p90": 92.428,
+                "p95": 115.929,
+                "p99_9": 174.826,
+                "max": 312.458
+              },
+              "requests": {
+                "total": 1509125,
+                "successful": 1509125,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 137384
+              },
+              "cpu": {
+                "avgUtilizationPercent": 70.7,
+                "maxUtilizationPercent": 82.3
+              }
             }
           ]
         },
@@ -191232,6 +194610,73 @@
               "cpu": {
                 "avgUtilizationPercent": 65.3,
                 "maxUtilizationPercent": 77.4
+              }
+            },
+            {
+              "version": "16.8.2",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "C#"
+                },
+                "runtime": {
+                  "name": ".NET"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 4982,
+                "bestRps": 5106,
+                "worstRps": 4967,
+                "cvPercent": 1.2,
+                "runsRps": [
+                  4979,
+                  4988,
+                  4982,
+                  4967,
+                  5106
+                ]
+              },
+              "latencyMs": {
+                "avg": 44.516,
+                "min": 0.614,
+                "med": 38.553,
+                "p90": 91.009,
+                "p95": 112.298,
+                "p99_9": 172.438,
+                "max": 286.119
+              },
+              "requests": {
+                "total": 1516101,
+                "successful": 1516101,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 126844
+              },
+              "cpu": {
+                "avgUtilizationPercent": 67.5,
+                "maxUtilizationPercent": 77.2
               }
             }
           ]
@@ -194466,6 +197911,74 @@
               "cpu": {
                 "avgUtilizationPercent": 80.9,
                 "maxUtilizationPercent": 91.1
+              }
+            },
+            {
+              "version": "2026-11-22-1912",
+              "run": {
+                "number": 526,
+                "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49025902082",
+                "startedAt": "2026-12-12T21:02:41Z",
+                "completedAt": "2026-12-13T09:23:34Z"
+              },
+              "measuredRuns": 5,
+              "platform": {
+                "language": {
+                  "name": "Java"
+                },
+                "runtime": {
+                  "name": "JVM",
+                  "version": "25.0.5"
+                }
+              },
+              "subgraphs": {
+                "framework": {
+                  "name": "Hot Chocolate",
+                  "version": "16.8.0"
+                },
+                "platform": {
+                  "language": {
+                    "name": "C#"
+                  },
+                  "runtime": {
+                    "name": ".NET",
+                    "version": "10.0.16"
+                  }
+                }
+              },
+              "throughput": {
+                "medianRps": 4865,
+                "bestRps": 4868,
+                "worstRps": 4849,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  4849,
+                  4868,
+                  4862,
+                  4866,
+                  4865
+                ]
+              },
+              "latencyMs": {
+                "avg": 45.795,
+                "min": 0.618,
+                "med": 38.749,
+                "p90": 95.562,
+                "p95": 118.125,
+                "p99_9": 179.239,
+                "max": 288.042
+              },
+              "requests": {
+                "total": 1473267,
+                "successful": 1473267,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2374192
+              },
+              "cpu": {
+                "avgUtilizationPercent": 80.6,
+                "maxUtilizationPercent": 90.6
               }
             }
           ]
