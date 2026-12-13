@@ -1,7 +1,7 @@
 using HotChocolate.Fusion.Configuration;
 using eShop.Gateway.BenchmarkDiagnostics;
 
-var builder = WebApplication.CreateBuilder(args);
+var builder = WebApplication.CreateSlimBuilder(args);
 
 builder.Logging.ClearProviders();
 
