@@ -1,0 +1,2675 @@
+{
+  "run": {
+    "number": 531,
+    "url": "https://github.com/ChilliCream/graphql-federation-benchmarks/actions/runs/49904004598",
+    "startedAt": "2026-12-16T21:02:10Z",
+    "completedAt": "2026-12-17T09:30:48Z",
+    "sourceCommit": "a39de6d4fab705a92417a71434dcc45cdcfee616",
+    "event": "schedule"
+  },
+  "hardware": {
+    "host": "bench-001",
+    "cpuModel": "AMD Ryzen 7 5700G with Radeon Graphics",
+    "hardwareThreads": 16,
+    "physicalCores": 8,
+    "threadsPerCore": 2,
+    "coreThreads": [
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        15
+      ]
+    ],
+    "memoryGb": 122,
+    "os": "Linux 6.8.0-147-generic"
+  },
+  "subgraphs": {
+    "framework": {
+      "name": "Hot Chocolate",
+      "version": "16.8.0"
+    },
+    "platform": {
+      "language": {
+        "name": "C#"
+      },
+      "runtime": {
+        "name": ".NET",
+        "version": "10.0.16"
+      }
+    }
+  },
+  "gateways": [
+    {
+      "id": "apollo-gateway",
+      "name": "Apollo Gateway",
+      "vendor": "Apollo",
+      "repositoryUrl": "https://github.com/apollographql/federation",
+      "variants": [
+        {
+          "id": "apollo-gateway",
+          "version": "2.14.5",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "TypeScript"
+            },
+            "runtime": {
+              "name": "Node.js",
+              "version": "24.21.0"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "apollo-router",
+      "name": "Apollo Router",
+      "vendor": "Apollo",
+      "repositoryUrl": "https://github.com/apollographql/router",
+      "variants": [
+        {
+          "id": "apollo-router",
+          "version": "2.19.2",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "Rust"
+            }
+          }
+        },
+        {
+          "id": "apollo-router-nightly",
+          "version": "3.0.0-preview.1-nightly.a59c31d6",
+          "label": "Apollo Router Nightly",
+          "preview": true,
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "Rust"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "caliban",
+      "name": "Caliban",
+      "vendor": "ghostdogpr",
+      "repositoryUrl": "https://github.com/ghostdogpr/caliban",
+      "variants": [
+        {
+          "id": "caliban",
+          "version": "3.2.1",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "Scala"
+            },
+            "runtime": {
+              "name": "JVM",
+              "version": "25.0.5"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cosmo",
+      "name": "Cosmo Router",
+      "vendor": "WunderGraph",
+      "repositoryUrl": "https://github.com/wundergraph/cosmo",
+      "variants": [
+        {
+          "id": "cosmo",
+          "version": "0.382.0",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "Go"
+            },
+            "runtime": {
+              "name": "Go"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "grafbase",
+      "name": "Grafbase Gateway",
+      "vendor": "Grafbase",
+      "repositoryUrl": "https://github.com/grafbase/grafbase",
+      "variants": [
+        {
+          "id": "grafbase",
+          "version": "0.53.5",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "Rust"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hive-gateway",
+      "name": "Hive Gateway",
+      "vendor": "The Guild",
+      "repositoryUrl": "https://github.com/graphql-hive/gateway",
+      "variants": [
+        {
+          "id": "hive-gateway",
+          "version": "3.1.0",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "TypeScript"
+            },
+            "runtime": {
+              "name": "Node.js",
+              "version": "24.21.0"
+            }
+          }
+        },
+        {
+          "id": "hive-gateway-router-runtime",
+          "version": "3.1.0",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "TypeScript"
+            },
+            "runtime": {
+              "name": "Node.js",
+              "version": "24.21.0"
+            }
+          },
+          "features": [
+            {
+              "id": "router-runtime",
+              "name": "Router Runtime",
+              "description": "Rust query planner/executor (@graphql-hive/router-runtime) instead of the JS one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hive-router",
+      "name": "Hive Router",
+      "vendor": "The Guild",
+      "repositoryUrl": "https://github.com/graphql-hive/router",
+      "variants": [
+        {
+          "id": "hive-router",
+          "version": "0.3.27",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "Rust"
+            }
+          }
+        },
+        {
+          "id": "hive-router-nightly",
+          "version": "0.6.0-nightly.5a497df9",
+          "label": "Hive Router Nightly",
+          "preview": true,
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "Rust"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fusion",
+      "name": "Fusion",
+      "vendor": "ChilliCream",
+      "repositoryUrl": "https://github.com/ChilliCream/graphql-platform",
+      "variants": [
+        {
+          "id": "fusion-net-11",
+          "version": "16.8.2",
+          "composition": "graphql-federation",
+          "platform": {
+            "language": {
+              "name": "C#"
+            },
+            "runtime": {
+              "name": ".NET",
+              "version": "11.0.0-rc.3.26522.148"
+            },
+            "features": [
+              {
+                "id": "runtime-async",
+                "name": "Runtime Async",
+                "description": "C# async methods compiled to runtime-async."
+              }
+            ]
+          }
+        },
+        {
+          "id": "fusion-aot-11",
+          "version": "16.8.2",
+          "composition": "graphql-federation",
+          "platform": {
+            "language": {
+              "name": "C#"
+            },
+            "runtime": {
+              "name": ".NET",
+              "version": "11.0.0-rc.3.26522.148"
+            },
+            "features": [
+              {
+                "id": "runtime-async",
+                "name": "Runtime Async",
+                "description": "C# async methods compiled to runtime-async."
+              },
+              {
+                "id": "aot",
+                "name": "AOT",
+                "description": "Native AOT publish."
+              }
+            ]
+          }
+        },
+        {
+          "id": "fusion-fed-net-11",
+          "version": "16.8.2",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "C#"
+            },
+            "runtime": {
+              "name": ".NET",
+              "version": "11.0.0-rc.3.26522.148"
+            },
+            "features": [
+              {
+                "id": "runtime-async",
+                "name": "Runtime Async",
+                "description": "C# async methods compiled to runtime-async."
+              }
+            ]
+          }
+        },
+        {
+          "id": "fusion-fed-aot-11",
+          "version": "16.8.2",
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "C#"
+            },
+            "runtime": {
+              "name": ".NET",
+              "version": "11.0.0-rc.3.26522.148"
+            },
+            "features": [
+              {
+                "id": "runtime-async",
+                "name": "Runtime Async",
+                "description": "C# async methods compiled to runtime-async."
+              },
+              {
+                "id": "aot",
+                "name": "AOT",
+                "description": "Native AOT publish."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "nitro-router",
+      "name": "Nitro Router",
+      "vendor": "ChilliCream",
+      "repositoryUrl": "https://github.com/ChilliCream/graphql-platform",
+      "variants": [
+        {
+          "id": "nitro-router",
+          "version": "16.8.2",
+          "preview": true,
+          "composition": "graphql-federation",
+          "platform": {
+            "language": {
+              "name": "C#"
+            },
+            "runtime": {
+              "name": ".NET"
+            }
+          }
+        },
+        {
+          "id": "nitro-router-fed",
+          "version": "16.8.2",
+          "preview": true,
+          "composition": "apollo-federation",
+          "platform": {
+            "language": {
+              "name": "C#"
+            },
+            "runtime": {
+              "name": ".NET"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feddi-gateway",
+      "name": "feddi-gateway",
+      "vendor": "feddi",
+      "repositoryUrl": "https://github.com/feddi-dev/feddi-gateway",
+      "variants": [
+        {
+          "id": "feddi-gateway",
+          "version": "2026-11-22-1912",
+          "preview": true,
+          "composition": "graphql-federation",
+          "platform": {
+            "language": {
+              "name": "Java"
+            },
+            "runtime": {
+              "name": "JVM",
+              "version": "25.0.5"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "constant",
+      "name": "constant-vus-over-time",
+      "description": "This scenario executes a constant load of 50 VUs over 120s.",
+      "config": {
+        "durationSeconds": 120,
+        "virtualUsers": 50,
+        "subgraphDelayMs": 0,
+        "warmupRuns": 1,
+        "measuredRuns": 5,
+        "cpuAllocation": {
+          "system": {
+            "threadIds": [
+              0,
+              8
+            ],
+            "hardwareThreads": 2,
+            "physicalCores": 1
+          },
+          "k6": {
+            "threadIds": [
+              1,
+              9
+            ],
+            "hardwareThreads": 2,
+            "physicalCores": 1
+          },
+          "gateway": {
+            "threadIds": [
+              2,
+              3,
+              10,
+              11
+            ],
+            "hardwareThreads": 4,
+            "physicalCores": 2
+          },
+          "subgraphs": {
+            "threadIds": [
+              4,
+              5,
+              6,
+              7,
+              12,
+              13,
+              14,
+              15
+            ],
+            "hardwareThreads": 8,
+            "physicalCores": 4
+          }
+        }
+      },
+      "results": [
+        {
+          "gateway": "apollo-gateway",
+          "variants": [
+            {
+              "variant": "apollo-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 272,
+                "bestRps": 273,
+                "worstRps": 271,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  271,
+                  272,
+                  272,
+                  273,
+                  271
+                ]
+              },
+              "latencyMs": {
+                "avg": 182.219,
+                "min": 7.423,
+                "med": 182.425,
+                "p90": 194.154,
+                "p95": 199.042,
+                "p99_9": 270.545,
+                "max": 332.827
+              },
+              "requests": {
+                "total": 164079,
+                "successful": 164079,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2103536
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "apollo-router",
+          "variants": [
+            {
+              "variant": "apollo-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 512,
+                "bestRps": 513,
+                "worstRps": 511,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  511,
+                  513,
+                  512,
+                  513,
+                  512
+                ]
+              },
+              "latencyMs": {
+                "avg": 96.847,
+                "min": 4.022,
+                "med": 96.244,
+                "p90": 119.343,
+                "p95": 126.182,
+                "p99_9": 161.756,
+                "max": 316.241
+              },
+              "requests": {
+                "total": 308476,
+                "successful": 308476,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 182916
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "variant": "apollo-router-nightly",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 504,
+                "bestRps": 505,
+                "worstRps": 502,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  505,
+                  504,
+                  503,
+                  502,
+                  504
+                ]
+              },
+              "latencyMs": {
+                "avg": 98.413,
+                "min": 4.35,
+                "med": 97.716,
+                "p90": 122.411,
+                "p95": 129.898,
+                "p99_9": 166.617,
+                "max": 310.68
+              },
+              "requests": {
+                "total": 303464,
+                "successful": 303464,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 185884
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "caliban",
+          "variants": [
+            {
+              "variant": "caliban",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1880,
+                "bestRps": 1884,
+                "worstRps": 1844,
+                "cvPercent": 1.1,
+                "runsRps": [
+                  1882,
+                  1884,
+                  1880,
+                  1846,
+                  1844
+                ]
+              },
+              "latencyMs": {
+                "avg": 26.327,
+                "min": 1.574,
+                "med": 25.639,
+                "p90": 36.923,
+                "p95": 40.573,
+                "p99_9": 59.707,
+                "max": 280.651
+              },
+              "requests": {
+                "total": 1122261,
+                "successful": 1122261,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 6078520
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "cosmo",
+          "variants": [
+            {
+              "variant": "cosmo",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1548,
+                "bestRps": 1548,
+                "worstRps": 1540,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  1547,
+                  1548,
+                  1548,
+                  1548,
+                  1540
+                ]
+              },
+              "latencyMs": {
+                "avg": 32.005,
+                "min": 1.873,
+                "med": 31.098,
+                "p90": 46.863,
+                "p95": 51.806,
+                "p99_9": 75.108,
+                "max": 285.71
+              },
+              "requests": {
+                "total": 929445,
+                "successful": 929445,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 178336
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "grafbase",
+          "variants": [
+            {
+              "variant": "grafbase",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 2073,
+                "bestRps": 2080,
+                "worstRps": 2063,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  2068,
+                  2063,
+                  2080,
+                  2073,
+                  2076
+                ]
+              },
+              "latencyMs": {
+                "avg": 23.841,
+                "min": 1.55,
+                "med": 23.597,
+                "p90": 28.718,
+                "p95": 30.423,
+                "p99_9": 39.67,
+                "max": 287.891
+              },
+              "requests": {
+                "total": 1245438,
+                "successful": 1245438,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 104064
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.6,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "hive-gateway",
+          "variants": [
+            {
+              "variant": "hive-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 366,
+                "bestRps": 367,
+                "worstRps": 365,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  366,
+                  365,
+                  365,
+                  367,
+                  366
+                ]
+              },
+              "latencyMs": {
+                "avg": 135.491,
+                "min": 5.472,
+                "med": 131.99,
+                "p90": 156.393,
+                "p95": 169.379,
+                "p99_9": 325.101,
+                "max": 357.86
+              },
+              "requests": {
+                "total": 220622,
+                "successful": 220622,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 3138928
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "variant": "hive-gateway-router-runtime",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1000,
+                "bestRps": 1000,
+                "worstRps": 996,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  1000,
+                  1000,
+                  997,
+                  996,
+                  1000
+                ]
+              },
+              "latencyMs": {
+                "avg": 49.597,
+                "min": 2.281,
+                "med": 43.502,
+                "p90": 76.921,
+                "p95": 95.919,
+                "p99_9": 148.855,
+                "max": 310.514
+              },
+              "requests": {
+                "total": 600687,
+                "successful": 600687,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2353620
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "hive-router",
+          "variants": [
+            {
+              "variant": "hive-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5288,
+                "bestRps": 5294,
+                "worstRps": 5244,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  5293,
+                  5294,
+                  5280,
+                  5288,
+                  5244
+                ]
+              },
+              "latencyMs": {
+                "avg": 9.24,
+                "min": 0.79,
+                "med": 8.456,
+                "p90": 13.908,
+                "p95": 17.426,
+                "p99_9": 28.7,
+                "max": 269.96
+              },
+              "requests": {
+                "total": 3170517,
+                "successful": 3170517,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 85032
+              },
+              "cpu": {
+                "avgUtilizationPercent": 92.9,
+                "maxUtilizationPercent": 97.4
+              }
+            },
+            {
+              "variant": "hive-router-nightly",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5420,
+                "bestRps": 5437,
+                "worstRps": 5413,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  5433,
+                  5437,
+                  5413,
+                  5420,
+                  5416
+                ]
+              },
+              "latencyMs": {
+                "avg": 9.01,
+                "min": 0.745,
+                "med": 8.111,
+                "p90": 13.904,
+                "p95": 17.498,
+                "p99_9": 28.914,
+                "max": 255.061
+              },
+              "requests": {
+                "total": 3256955,
+                "successful": 3256955,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 86700
+              },
+              "cpu": {
+                "avgUtilizationPercent": 90.4,
+                "maxUtilizationPercent": 95.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "fusion",
+          "variants": [
+            {
+              "variant": "fusion-net-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 6124,
+                "bestRps": 6158,
+                "worstRps": 6093,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  6116,
+                  6124,
+                  6093,
+                  6134,
+                  6158
+                ]
+              },
+              "latencyMs": {
+                "avg": 7.953,
+                "min": 0.601,
+                "med": 7.024,
+                "p90": 13.606,
+                "p95": 16.672,
+                "p99_9": 29.018,
+                "max": 256.009
+              },
+              "requests": {
+                "total": 3677412,
+                "successful": 3677412,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 342740
+              },
+              "cpu": {
+                "avgUtilizationPercent": 77.9,
+                "maxUtilizationPercent": 85.8
+              }
+            },
+            {
+              "variant": "fusion-aot-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 6026,
+                "bestRps": 6121,
+                "worstRps": 6011,
+                "cvPercent": 0.8,
+                "runsRps": [
+                  6088,
+                  6011,
+                  6026,
+                  6121,
+                  6026
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.084,
+                "min": 0.643,
+                "med": 7.111,
+                "p90": 13.801,
+                "p95": 17.005,
+                "p99_9": 29.997,
+                "max": 250.716
+              },
+              "requests": {
+                "total": 3635075,
+                "successful": 3635075,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 85960
+              },
+              "cpu": {
+                "avgUtilizationPercent": 79.5,
+                "maxUtilizationPercent": 88.1
+              }
+            },
+            {
+              "variant": "fusion-fed-net-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5911,
+                "bestRps": 5919,
+                "worstRps": 5877,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5904,
+                  5877,
+                  5919,
+                  5911,
+                  5919
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.244,
+                "min": 0.635,
+                "med": 7.275,
+                "p90": 14.001,
+                "p95": 17.129,
+                "p99_9": 30.339,
+                "max": 268.271
+              },
+              "requests": {
+                "total": 3545957,
+                "successful": 3545957,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 352112
+              },
+              "cpu": {
+                "avgUtilizationPercent": 75.6,
+                "maxUtilizationPercent": 83.9
+              }
+            },
+            {
+              "variant": "fusion-fed-aot-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5961,
+                "bestRps": 5995,
+                "worstRps": 5910,
+                "cvPercent": 0.6,
+                "runsRps": [
+                  5956,
+                  5961,
+                  5993,
+                  5910,
+                  5995
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.178,
+                "min": 0.654,
+                "med": 7.242,
+                "p90": 13.686,
+                "p95": 16.91,
+                "p99_9": 29.634,
+                "max": 265.291
+              },
+              "requests": {
+                "total": 3580457,
+                "successful": 3580457,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 78400
+              },
+              "cpu": {
+                "avgUtilizationPercent": 80.8,
+                "maxUtilizationPercent": 88.9
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "nitro-router",
+          "variants": [
+            {
+              "variant": "nitro-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 6089,
+                "bestRps": 6099,
+                "worstRps": 6079,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  6094,
+                  6079,
+                  6089,
+                  6099,
+                  6088
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.004,
+                "min": 0.613,
+                "med": 7.05,
+                "p90": 13.532,
+                "p95": 16.816,
+                "p99_9": 29.536,
+                "max": 270.076
+              },
+              "requests": {
+                "total": 3656328,
+                "successful": 3656328,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 111372
+              },
+              "cpu": {
+                "avgUtilizationPercent": 82.2,
+                "maxUtilizationPercent": 89.8
+              }
+            },
+            {
+              "variant": "nitro-router-fed",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 6026,
+                "bestRps": 6041,
+                "worstRps": 5936,
+                "cvPercent": 0.7,
+                "runsRps": [
+                  6027,
+                  5936,
+                  6026,
+                  6041,
+                  5976
+                ]
+              },
+              "latencyMs": {
+                "avg": 8.085,
+                "min": 0.646,
+                "med": 7.147,
+                "p90": 13.644,
+                "p95": 16.855,
+                "p99_9": 29.456,
+                "max": 191.018
+              },
+              "requests": {
+                "total": 3603315,
+                "successful": 3603315,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 110480
+              },
+              "cpu": {
+                "avgUtilizationPercent": 81.9,
+                "maxUtilizationPercent": 90.2
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "feddi-gateway",
+          "variants": [
+            {
+              "variant": "feddi-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5242,
+                "bestRps": 5263,
+                "worstRps": 5228,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5253,
+                  5234,
+                  5228,
+                  5263,
+                  5242
+                ]
+              },
+              "latencyMs": {
+                "avg": 9.325,
+                "min": 0.682,
+                "med": 8.354,
+                "p90": 15.321,
+                "p95": 18.713,
+                "p99_9": 32.066,
+                "max": 248.75
+              },
+              "requests": {
+                "total": 3148774,
+                "successful": 3148774,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2357740
+              },
+              "cpu": {
+                "avgUtilizationPercent": 95.2,
+                "maxUtilizationPercent": 98.2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constant-latency",
+      "name": "constant-vus-with-latency",
+      "description": "This scenario executes a constant load of 50 VUs over 120s with a simulated 4ms IO delay on each subgraph request.",
+      "config": {
+        "durationSeconds": 120,
+        "virtualUsers": 50,
+        "subgraphDelayMs": 4,
+        "warmupRuns": 1,
+        "measuredRuns": 5,
+        "cpuAllocation": {
+          "system": {
+            "threadIds": [
+              0,
+              8
+            ],
+            "hardwareThreads": 2,
+            "physicalCores": 1
+          },
+          "k6": {
+            "threadIds": [
+              1,
+              9
+            ],
+            "hardwareThreads": 2,
+            "physicalCores": 1
+          },
+          "gateway": {
+            "threadIds": [
+              2,
+              3,
+              10,
+              11
+            ],
+            "hardwareThreads": 4,
+            "physicalCores": 2
+          },
+          "subgraphs": {
+            "threadIds": [
+              4,
+              5,
+              6,
+              7,
+              12,
+              13,
+              14,
+              15
+            ],
+            "hardwareThreads": 8,
+            "physicalCores": 4
+          }
+        }
+      },
+      "results": [
+        {
+          "gateway": "apollo-gateway",
+          "variants": [
+            {
+              "variant": "apollo-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 271,
+                "bestRps": 273,
+                "worstRps": 271,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  272,
+                  271,
+                  273,
+                  271,
+                  271
+                ]
+              },
+              "latencyMs": {
+                "avg": 180.071,
+                "min": 21.813,
+                "med": 179.178,
+                "p90": 204.751,
+                "p95": 208.829,
+                "p99_9": 275.665,
+                "max": 370.722
+              },
+              "requests": {
+                "total": 166335,
+                "successful": 166335,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2114212
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "apollo-router",
+          "variants": [
+            {
+              "variant": "apollo-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 556,
+                "bestRps": 557,
+                "worstRps": 555,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  556,
+                  555,
+                  557,
+                  556,
+                  557
+                ]
+              },
+              "latencyMs": {
+                "avg": 87.988,
+                "min": 19.47,
+                "med": 87.15,
+                "p90": 105.006,
+                "p95": 110.796,
+                "p99_9": 136.464,
+                "max": 330.188
+              },
+              "requests": {
+                "total": 339733,
+                "successful": 339733,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 187316
+              },
+              "cpu": {
+                "avgUtilizationPercent": 100.0,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "variant": "apollo-router-nightly",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 504,
+                "bestRps": 506,
+                "worstRps": 502,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  503,
+                  506,
+                  504,
+                  502,
+                  505
+                ]
+              },
+              "latencyMs": {
+                "avg": 97.173,
+                "min": 18.004,
+                "med": 96.267,
+                "p90": 118.312,
+                "p95": 124.785,
+                "p99_9": 157.464,
+                "max": 346.64
+              },
+              "requests": {
+                "total": 307801,
+                "successful": 307801,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 184304
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "caliban",
+          "variants": [
+            {
+              "variant": "caliban",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1709,
+                "bestRps": 1715,
+                "worstRps": 1703,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  1715,
+                  1709,
+                  1712,
+                  1703,
+                  1709
+                ]
+              },
+              "latencyMs": {
+                "avg": 28.579,
+                "min": 17.41,
+                "med": 28.143,
+                "p90": 32.816,
+                "p95": 34.589,
+                "p99_9": 44.832,
+                "max": 284.894
+              },
+              "requests": {
+                "total": 1041808,
+                "successful": 1041808,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 7026372
+              },
+              "cpu": {
+                "avgUtilizationPercent": 92.6,
+                "maxUtilizationPercent": 96.7
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "cosmo",
+          "variants": [
+            {
+              "variant": "cosmo",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1464,
+                "bestRps": 1467,
+                "worstRps": 1464,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  1467,
+                  1466,
+                  1464,
+                  1464,
+                  1464
+                ]
+              },
+              "latencyMs": {
+                "avg": 33.403,
+                "min": 17.693,
+                "med": 32.722,
+                "p90": 40.149,
+                "p95": 42.543,
+                "p99_9": 54.277,
+                "max": 298.082
+              },
+              "requests": {
+                "total": 892896,
+                "successful": 892896,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 163744
+              },
+              "cpu": {
+                "avgUtilizationPercent": 98.9,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "grafbase",
+          "variants": [
+            {
+              "variant": "grafbase",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1559,
+                "bestRps": 1571,
+                "worstRps": 1555,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  1570,
+                  1555,
+                  1559,
+                  1556,
+                  1571
+                ]
+              },
+              "latencyMs": {
+                "avg": 31.316,
+                "min": 17.492,
+                "med": 30.969,
+                "p90": 36.308,
+                "p95": 37.869,
+                "p99_9": 46.321,
+                "max": 300.576
+              },
+              "requests": {
+                "total": 951829,
+                "successful": 951829,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 101584
+              },
+              "cpu": {
+                "avgUtilizationPercent": 78.6,
+                "maxUtilizationPercent": 83.2
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "hive-gateway",
+          "variants": [
+            {
+              "variant": "hive-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 364,
+                "bestRps": 366,
+                "worstRps": 361,
+                "cvPercent": 0.6,
+                "runsRps": [
+                  364,
+                  366,
+                  365,
+                  361,
+                  362
+                ]
+              },
+              "latencyMs": {
+                "avg": 134.833,
+                "min": 17.996,
+                "med": 131.09,
+                "p90": 155.877,
+                "p95": 169.419,
+                "p99_9": 322.28,
+                "max": 359.361
+              },
+              "requests": {
+                "total": 221589,
+                "successful": 221589,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 3148624
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.5,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "variant": "hive-gateway-router-runtime",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1009,
+                "bestRps": 1011,
+                "worstRps": 1006,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  1007,
+                  1009,
+                  1009,
+                  1011,
+                  1006
+                ]
+              },
+              "latencyMs": {
+                "avg": 48.512,
+                "min": 18.488,
+                "med": 41.648,
+                "p90": 73.812,
+                "p95": 89.51,
+                "p99_9": 144.306,
+                "max": 324.554
+              },
+              "requests": {
+                "total": 614912,
+                "successful": 614912,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2368016
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.7,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "hive-router",
+          "variants": [
+            {
+              "variant": "hive-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3613,
+                "bestRps": 3625,
+                "worstRps": 3595,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  3618,
+                  3595,
+                  3606,
+                  3625,
+                  3613
+                ]
+              },
+              "latencyMs": {
+                "avg": 13.537,
+                "min": 8.251,
+                "med": 13.127,
+                "p90": 16.475,
+                "p95": 17.678,
+                "p99_9": 24.971,
+                "max": 286.57
+              },
+              "requests": {
+                "total": 2183793,
+                "successful": 2183793,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 80832
+              },
+              "cpu": {
+                "avgUtilizationPercent": 60.1,
+                "maxUtilizationPercent": 64.1
+              }
+            },
+            {
+              "variant": "hive-router-nightly",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3646,
+                "bestRps": 3649,
+                "worstRps": 3630,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  3630,
+                  3646,
+                  3646,
+                  3649,
+                  3647
+                ]
+              },
+              "latencyMs": {
+                "avg": 13.415,
+                "min": 8.128,
+                "med": 13.007,
+                "p90": 16.332,
+                "p95": 17.535,
+                "p99_9": 24.544,
+                "max": 285.202
+              },
+              "requests": {
+                "total": 2203225,
+                "successful": 2203225,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 81884
+              },
+              "cpu": {
+                "avgUtilizationPercent": 57.8,
+                "maxUtilizationPercent": 62.4
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "fusion",
+          "variants": [
+            {
+              "variant": "fusion-net-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3985,
+                "bestRps": 3991,
+                "worstRps": 3977,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  3981,
+                  3986,
+                  3991,
+                  3985,
+                  3977
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.252,
+                "min": 7.868,
+                "med": 11.752,
+                "p90": 15.067,
+                "p95": 16.411,
+                "p99_9": 23.711,
+                "max": 281.403
+              },
+              "requests": {
+                "total": 2408697,
+                "successful": 2408697,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 359752
+              },
+              "cpu": {
+                "avgUtilizationPercent": 51.5,
+                "maxUtilizationPercent": 54.2
+              }
+            },
+            {
+              "variant": "fusion-aot-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3924,
+                "bestRps": 3946,
+                "worstRps": 3899,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  3946,
+                  3918,
+                  3924,
+                  3927,
+                  3899
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.442,
+                "min": 7.884,
+                "med": 11.897,
+                "p90": 15.424,
+                "p95": 16.886,
+                "p99_9": 24.418,
+                "max": 273.192
+              },
+              "requests": {
+                "total": 2371712,
+                "successful": 2371712,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 87832
+              },
+              "cpu": {
+                "avgUtilizationPercent": 55.3,
+                "maxUtilizationPercent": 58.0
+              }
+            },
+            {
+              "variant": "fusion-fed-net-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3896,
+                "bestRps": 3906,
+                "worstRps": 3879,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  3879,
+                  3888,
+                  3896,
+                  3900,
+                  3906
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.528,
+                "min": 7.844,
+                "med": 11.986,
+                "p90": 15.556,
+                "p95": 17.014,
+                "p99_9": 25.298,
+                "max": 281.654
+              },
+              "requests": {
+                "total": 2354189,
+                "successful": 2354189,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 352396
+              },
+              "cpu": {
+                "avgUtilizationPercent": 48.7,
+                "maxUtilizationPercent": 51.9
+              }
+            },
+            {
+              "variant": "fusion-fed-aot-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3912,
+                "bestRps": 3927,
+                "worstRps": 3871,
+                "cvPercent": 0.6,
+                "runsRps": [
+                  3912,
+                  3927,
+                  3920,
+                  3896,
+                  3871
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.482,
+                "min": 7.992,
+                "med": 12.001,
+                "p90": 15.335,
+                "p95": 16.651,
+                "p99_9": 24.282,
+                "max": 288.16
+              },
+              "requests": {
+                "total": 2360960,
+                "successful": 2360960,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 84524
+              },
+              "cpu": {
+                "avgUtilizationPercent": 51.6,
+                "maxUtilizationPercent": 54.5
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "nitro-router",
+          "variants": [
+            {
+              "variant": "nitro-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3964,
+                "bestRps": 3967,
+                "worstRps": 3952,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  3958,
+                  3952,
+                  3967,
+                  3967,
+                  3964
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.321,
+                "min": 7.972,
+                "med": 11.853,
+                "p90": 15.045,
+                "p95": 16.326,
+                "p99_9": 23.563,
+                "max": 261.622
+              },
+              "requests": {
+                "total": 2395277,
+                "successful": 2395277,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 122472
+              },
+              "cpu": {
+                "avgUtilizationPercent": 57.4,
+                "maxUtilizationPercent": 60.9
+              }
+            },
+            {
+              "variant": "nitro-router-fed",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3916,
+                "bestRps": 3931,
+                "worstRps": 3895,
+                "cvPercent": 0.4,
+                "runsRps": [
+                  3895,
+                  3901,
+                  3916,
+                  3931,
+                  3931
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.466,
+                "min": 7.936,
+                "med": 11.94,
+                "p90": 15.369,
+                "p95": 16.839,
+                "p99_9": 24.86,
+                "max": 290.404
+              },
+              "requests": {
+                "total": 2366988,
+                "successful": 2366988,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 122336
+              },
+              "cpu": {
+                "avgUtilizationPercent": 53.4,
+                "maxUtilizationPercent": 57.5
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "feddi-gateway",
+          "variants": [
+            {
+              "variant": "feddi-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 3886,
+                "bestRps": 3899,
+                "worstRps": 3880,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  3886,
+                  3899,
+                  3899,
+                  3886,
+                  3880
+                ]
+              },
+              "latencyMs": {
+                "avg": 12.565,
+                "min": 8.038,
+                "med": 12.086,
+                "p90": 15.322,
+                "p95": 16.668,
+                "p99_9": 24.426,
+                "max": 279.79
+              },
+              "requests": {
+                "total": 2352077,
+                "successful": 2352077,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2359880
+              },
+              "cpu": {
+                "avgUtilizationPercent": 63.3,
+                "maxUtilizationPercent": 68.4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burst",
+      "name": "burst-vus",
+      "description": "This scenario is a burst stress test with peaks up to 500 VUs over 60s.",
+      "config": {
+        "durationSeconds": 60,
+        "virtualUsers": 500,
+        "subgraphDelayMs": 0,
+        "warmupRuns": 1,
+        "measuredRuns": 5,
+        "cpuAllocation": {
+          "system": {
+            "threadIds": [
+              0,
+              8
+            ],
+            "hardwareThreads": 2,
+            "physicalCores": 1
+          },
+          "k6": {
+            "threadIds": [
+              1,
+              9
+            ],
+            "hardwareThreads": 2,
+            "physicalCores": 1
+          },
+          "gateway": {
+            "threadIds": [
+              2,
+              3,
+              10,
+              11
+            ],
+            "hardwareThreads": 4,
+            "physicalCores": 2
+          },
+          "subgraphs": {
+            "threadIds": [
+              4,
+              5,
+              6,
+              7,
+              12,
+              13,
+              14,
+              15
+            ],
+            "hardwareThreads": 8,
+            "physicalCores": 4
+          }
+        }
+      },
+      "results": [
+        {
+          "gateway": "apollo-gateway",
+          "variants": [
+            {
+              "variant": "apollo-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 247,
+                "bestRps": 248,
+                "worstRps": 246,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  247,
+                  246,
+                  247,
+                  248,
+                  247
+                ]
+              },
+              "latencyMs": {
+                "avg": 857.691,
+                "min": 7.439,
+                "med": 781.692,
+                "p90": 1733.704,
+                "p95": 1870.885,
+                "p99_9": 2634.451,
+                "max": 3529.908
+              },
+              "requests": {
+                "total": 79531,
+                "successful": 79531,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2448940
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "apollo-router",
+          "variants": [
+            {
+              "variant": "apollo-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 496,
+                "bestRps": 500,
+                "worstRps": 494,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  496,
+                  500,
+                  500,
+                  494,
+                  496
+                ]
+              },
+              "latencyMs": {
+                "avg": 422.826,
+                "min": 3.881,
+                "med": 339.526,
+                "p90": 523.249,
+                "p95": 583.175,
+                "p99_9": 27663.737,
+                "max": 30077.044
+              },
+              "requests": {
+                "total": 155534,
+                "successful": 153932,
+                "failed": 1602
+              },
+              "memory": {
+                "peakRssKiB": 540616
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.9,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "variant": "apollo-router-nightly",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 480,
+                "bestRps": 486,
+                "worstRps": 471,
+                "cvPercent": 1.2,
+                "runsRps": [
+                  471,
+                  480,
+                  480,
+                  484,
+                  486
+                ]
+              },
+              "latencyMs": {
+                "avg": 373.441,
+                "min": 4.137,
+                "med": 397.841,
+                "p90": 646.685,
+                "p95": 694.241,
+                "p99_9": 884.532,
+                "max": 25980.584
+              },
+              "requests": {
+                "total": 151173,
+                "successful": 148348,
+                "failed": 2825
+              },
+              "memory": {
+                "peakRssKiB": 530816
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "caliban",
+          "variants": [
+            {
+              "variant": "caliban",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1773,
+                "bestRps": 1775,
+                "worstRps": 1768,
+                "cvPercent": 0.2,
+                "runsRps": [
+                  1774,
+                  1768,
+                  1770,
+                  1775,
+                  1773
+                ]
+              },
+              "latencyMs": {
+                "avg": 129.804,
+                "min": 1.57,
+                "med": 107.606,
+                "p90": 267.411,
+                "p95": 318.161,
+                "p99_9": 578.791,
+                "max": 802.087
+              },
+              "requests": {
+                "total": 543952,
+                "successful": 543952,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 11463276
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "cosmo",
+          "variants": [
+            {
+              "variant": "cosmo",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 1402,
+                "bestRps": 1404,
+                "worstRps": 1399,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  1404,
+                  1402,
+                  1400,
+                  1402,
+                  1399
+                ]
+              },
+              "latencyMs": {
+                "avg": 163.439,
+                "min": 1.806,
+                "med": 163.16,
+                "p90": 308.699,
+                "p95": 330.53,
+                "p99_9": 394.218,
+                "max": 459.062
+              },
+              "requests": {
+                "total": 431116,
+                "successful": 431116,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 625540
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "grafbase",
+          "variants": [
+            {
+              "variant": "grafbase",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 2268,
+                "bestRps": 2311,
+                "worstRps": 2055,
+                "cvPercent": 4.6,
+                "runsRps": [
+                  2291,
+                  2055,
+                  2252,
+                  2268,
+                  2311
+                ]
+              },
+              "latencyMs": {
+                "avg": 99.762,
+                "min": 0.302,
+                "med": 94.435,
+                "p90": 158.573,
+                "p95": 172.919,
+                "p99_9": 2365.033,
+                "max": 14088.9
+              },
+              "requests": {
+                "total": 687235,
+                "successful": 387523,
+                "failed": 299712
+              },
+              "memory": {
+                "peakRssKiB": 212992
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.8,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "hive-gateway",
+          "variants": [
+            {
+              "variant": "hive-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 331,
+                "bestRps": 332,
+                "worstRps": 327,
+                "cvPercent": 0.7,
+                "runsRps": [
+                  327,
+                  328,
+                  332,
+                  331,
+                  332
+                ]
+              },
+              "latencyMs": {
+                "avg": 654.29,
+                "min": 5.159,
+                "med": 602.757,
+                "p90": 1302.402,
+                "p95": 1427.057,
+                "p99_9": 2375.518,
+                "max": 2997.76
+              },
+              "requests": {
+                "total": 104950,
+                "successful": 104950,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 3156108
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.4,
+                "maxUtilizationPercent": 100.0
+              }
+            },
+            {
+              "variant": "hive-gateway-router-runtime",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 984,
+                "bestRps": 985,
+                "worstRps": 979,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  979,
+                  985,
+                  985,
+                  979,
+                  984
+                ]
+              },
+              "latencyMs": {
+                "avg": 231.541,
+                "min": 2.124,
+                "med": 219.456,
+                "p90": 445.368,
+                "p95": 490.029,
+                "p99_9": 688.16,
+                "max": 1081.205
+              },
+              "requests": {
+                "total": 303060,
+                "successful": 303060,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2448616
+              },
+              "cpu": {
+                "avgUtilizationPercent": 99.7,
+                "maxUtilizationPercent": 100.0
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "hive-router",
+          "variants": [
+            {
+              "variant": "hive-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 4572,
+                "bestRps": 4665,
+                "worstRps": 4551,
+                "cvPercent": 1.0,
+                "runsRps": [
+                  4665,
+                  4568,
+                  4602,
+                  4551,
+                  4572
+                ]
+              },
+              "latencyMs": {
+                "avg": 49.377,
+                "min": 0.699,
+                "med": 41.382,
+                "p90": 105.389,
+                "p95": 130.832,
+                "p99_9": 181.81,
+                "max": 264.398
+              },
+              "requests": {
+                "total": 1393254,
+                "successful": 1393254,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 132852
+              },
+              "cpu": {
+                "avgUtilizationPercent": 85.6,
+                "maxUtilizationPercent": 93.7
+              }
+            },
+            {
+              "variant": "hive-router-nightly",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 4605,
+                "bestRps": 4650,
+                "worstRps": 4598,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  4650,
+                  4610,
+                  4598,
+                  4605,
+                  4605
+                ]
+              },
+              "latencyMs": {
+                "avg": 48.783,
+                "min": 0.689,
+                "med": 41.212,
+                "p90": 102.219,
+                "p95": 126.505,
+                "p99_9": 183.927,
+                "max": 330.362
+              },
+              "requests": {
+                "total": 1399792,
+                "successful": 1399792,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 124824
+              },
+              "cpu": {
+                "avgUtilizationPercent": 82.3,
+                "maxUtilizationPercent": 90.2
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "fusion",
+          "variants": [
+            {
+              "variant": "fusion-net-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5025,
+                "bestRps": 5038,
+                "worstRps": 4998,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5028,
+                  5025,
+                  4998,
+                  5013,
+                  5038
+                ]
+              },
+              "latencyMs": {
+                "avg": 43.945,
+                "min": 0.574,
+                "med": 37.422,
+                "p90": 90.39,
+                "p95": 111.981,
+                "p99_9": 166.494,
+                "max": 297.608
+              },
+              "requests": {
+                "total": 1519821,
+                "successful": 1519821,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 363784
+              },
+              "cpu": {
+                "avgUtilizationPercent": 63.6,
+                "maxUtilizationPercent": 74.7
+              }
+            },
+            {
+              "variant": "fusion-aot-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5059,
+                "bestRps": 5069,
+                "worstRps": 4971,
+                "cvPercent": 0.8,
+                "runsRps": [
+                  5059,
+                  4971,
+                  5069,
+                  5060,
+                  5056
+                ]
+              },
+              "latencyMs": {
+                "avg": 44.054,
+                "min": 0.598,
+                "med": 37.985,
+                "p90": 90.68,
+                "p95": 111.896,
+                "p99_9": 167.246,
+                "max": 450.767
+              },
+              "requests": {
+                "total": 1527217,
+                "successful": 1527217,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 103912
+              },
+              "cpu": {
+                "avgUtilizationPercent": 73.2,
+                "maxUtilizationPercent": 83.7
+              }
+            },
+            {
+              "variant": "fusion-fed-net-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5012,
+                "bestRps": 5023,
+                "worstRps": 4979,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  5023,
+                  5012,
+                  5006,
+                  5017,
+                  4979
+                ]
+              },
+              "latencyMs": {
+                "avg": 43.762,
+                "min": 0.571,
+                "med": 37.76,
+                "p90": 90.039,
+                "p95": 111.955,
+                "p99_9": 169.135,
+                "max": 308.384
+              },
+              "requests": {
+                "total": 1516294,
+                "successful": 1516294,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 365344
+              },
+              "cpu": {
+                "avgUtilizationPercent": 59.8,
+                "maxUtilizationPercent": 68.3
+              }
+            },
+            {
+              "variant": "fusion-fed-aot-11",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5139,
+                "bestRps": 5151,
+                "worstRps": 5042,
+                "cvPercent": 0.9,
+                "runsRps": [
+                  5139,
+                  5042,
+                  5145,
+                  5151,
+                  5099
+                ]
+              },
+              "latencyMs": {
+                "avg": 42.644,
+                "min": 0.598,
+                "med": 36.643,
+                "p90": 86.648,
+                "p95": 107.816,
+                "p99_9": 163.245,
+                "max": 271.271
+              },
+              "requests": {
+                "total": 1549610,
+                "successful": 1549610,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 102632
+              },
+              "cpu": {
+                "avgUtilizationPercent": 66.1,
+                "maxUtilizationPercent": 79.5
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "nitro-router",
+          "variants": [
+            {
+              "variant": "nitro-router",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 4960,
+                "bestRps": 4999,
+                "worstRps": 4943,
+                "cvPercent": 0.5,
+                "runsRps": [
+                  4943,
+                  4999,
+                  4960,
+                  4987,
+                  4949
+                ]
+              },
+              "latencyMs": {
+                "avg": 44.448,
+                "min": 0.598,
+                "med": 38.129,
+                "p90": 90.876,
+                "p95": 113.484,
+                "p99_9": 170.415,
+                "max": 308.376
+              },
+              "requests": {
+                "total": 1504470,
+                "successful": 1504470,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 131836
+              },
+              "cpu": {
+                "avgUtilizationPercent": 67.3,
+                "maxUtilizationPercent": 75.8
+              }
+            },
+            {
+              "variant": "nitro-router-fed",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 5000,
+                "bestRps": 5012,
+                "worstRps": 4996,
+                "cvPercent": 0.1,
+                "runsRps": [
+                  5000,
+                  5009,
+                  4996,
+                  5012,
+                  4999
+                ]
+              },
+              "latencyMs": {
+                "avg": 44.483,
+                "min": 0.597,
+                "med": 38.297,
+                "p90": 92.423,
+                "p95": 112.989,
+                "p99_9": 166.92,
+                "max": 309.351
+              },
+              "requests": {
+                "total": 1515503,
+                "successful": 1515503,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 129184
+              },
+              "cpu": {
+                "avgUtilizationPercent": 67.2,
+                "maxUtilizationPercent": 81.3
+              }
+            }
+          ]
+        },
+        {
+          "gateway": "feddi-gateway",
+          "variants": [
+            {
+              "variant": "feddi-gateway",
+              "status": "complete",
+              "throughput": {
+                "medianRps": 4722,
+                "bestRps": 4734,
+                "worstRps": 4702,
+                "cvPercent": 0.3,
+                "runsRps": [
+                  4734,
+                  4702,
+                  4716,
+                  4722,
+                  4729
+                ]
+              },
+              "latencyMs": {
+                "avg": 47.681,
+                "min": 0.616,
+                "med": 39.799,
+                "p90": 99.974,
+                "p95": 126.362,
+                "p99_9": 195.146,
+                "max": 300.963
+              },
+              "requests": {
+                "total": 1430508,
+                "successful": 1430508,
+                "failed": 0
+              },
+              "memory": {
+                "peakRssKiB": 2337744
+              },
+              "cpu": {
+                "avgUtilizationPercent": 81.6,
+                "maxUtilizationPercent": 90.5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
