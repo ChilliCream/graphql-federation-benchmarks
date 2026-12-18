@@ -11,29 +11,29 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
 
 | Gateway | Version | Median RPS | Best RPS | Worst RPS | CV% | Peak Memory | Memory per Request | Notes |
 | :------ | :------ | ---------: | -------: | --------: | --: | ----------: | -----------------: | :---- |
-| fusion-fed-aot-11 | 16.8.2 | 5,139 | 5,151 | 5,042 | 0.9% | 100 MB | 20.0 KB |  |
-| fusion-aot-11 | 16.8.2 | 5,059 | 5,069 | 4,971 | 0.8% | 101 MB | 20.5 KB |  |
-| fusion-net-11 | 16.8.2 | 5,025 | 5,038 | 4,998 | 0.3% | 355 MB | 72.4 KB |  |
-| fusion-fed-net-11 | 16.8.2 | 5,012 | 5,023 | 4,979 | 0.3% | 357 MB | 72.9 KB |  |
-| nitro-router-fed | 16.8.2 | 5,000 | 5,012 | 4,996 | 0.1% | 126 MB | 25.8 KB |  |
-| nitro-router | 16.8.2 | 4,960 | 4,999 | 4,943 | 0.5% | 129 MB | 26.6 KB |  |
-| feddi-gateway | 2026-11-22-1912 | 4,722 | 4,734 | 4,702 | 0.3% | 2,283 MB | 495.1 KB |  |
-| hive-router-nightly | v0.6.0-nightly.5a497df9 | 4,605 | 4,650 | 4,598 | 0.5% | 122 MB | 27.1 KB |  |
-| hive-router | v0.3.27 | 4,572 | 4,665 | 4,551 | 1.0% | 130 MB | 29.1 KB |  |
-| caliban | 3.2.1 | 1,773 | 1,775 | 1,768 | 0.2% | 11,195 MB | 6,465.5 KB |  |
-| cosmo | 0.382.0 | 1,402 | 1,404 | 1,399 | 0.1% | 611 MB | 446.2 KB |  |
-| hive-gateway-router-runtime | 3.1.0 | 984 | 985 | 979 | 0.3% | 2,391 MB | 2,488.4 KB |  |
-| hive-gateway | 3.1.0 | 331 | 332 | 327 | 0.7% | 3,082 MB | 9,535.1 KB |  |
-| apollo-gateway | 2.14.5 | 247 | 248 | 246 | 0.3% | 2,392 MB | 9,914.7 KB |  |
-| apollo-router | v2.19.2 | — | — | — | — | — | — | non-compatible response (1602 across 5/5 runs) |
-| apollo-router-nightly | v3.0.0-preview.1-nightly.a59c31d6 | — | — | — | — | — | — | non-compatible response (2825 across 5/5 runs) |
-| grafbase | 0.53.5 | — | — | — | — | — | — | non-compatible response (299712 across 5/5 runs) |
+| fusion-fed-net-11 | 16.8.2 | 5,173 | 5,179 | 5,162 | 0.1% | 355 MB | 70.3 KB |  |
+| fusion-net-11 | 16.8.2 | 5,155 | 5,166 | 5,140 | 0.2% | 365 MB | 72.5 KB |  |
+| nitro-router-fed | 16.8.2 | 5,097 | 5,130 | 5,093 | 0.3% | 126 MB | 25.3 KB |  |
+| fusion-aot-11 | 16.8.2 | 5,024 | 5,028 | 4,987 | 0.3% | 99 MB | 20.3 KB |  |
+| fusion-fed-aot-11 | 16.8.2 | 4,986 | 5,080 | 4,945 | 1.2% | 101 MB | 20.8 KB |  |
+| nitro-router | 16.8.2 | 4,980 | 5,088 | 4,963 | 1.0% | 132 MB | 27.1 KB |  |
+| feddi-gateway | 2026-11-22-1912 | 4,850 | 4,855 | 4,759 | 0.9% | 2,312 MB | 488.2 KB |  |
+| hive-router-nightly | v0.6.1-nightly.9a66ed4a | 4,698 | 4,718 | 4,681 | 0.4% | 126 MB | 27.4 KB |  |
+| hive-router | v0.3.27 | 4,603 | 4,622 | 4,587 | 0.3% | 127 MB | 28.3 KB |  |
+| caliban | 3.2.1 | 1,615 | 1,621 | 1,598 | 0.5% | 11,042 MB | 7,001.2 KB |  |
+| cosmo | 0.382.0 | 1,399 | 1,404 | 1,398 | 0.2% | 672 MB | 491.7 KB |  |
+| hive-gateway-router-runtime | 3.1.0 | 967 | 971 | 965 | 0.2% | 2,441 MB | 2,585.4 KB |  |
+| hive-gateway | 3.1.0 | 334 | 336 | 332 | 0.4% | 3,120 MB | 9,566.0 KB |  |
+| apollo-gateway | 2.14.5 | 243 | 243 | 241 | 0.4% | 2,385 MB | 10,050.1 KB |  |
+| apollo-router | v2.19.2 | — | — | — | — | — | — | non-compatible response (1447 across 5/5 runs) |
+| apollo-router-nightly | v3.0.0-preview.1-nightly.854a45ad | — | — | — | — | — | — | non-compatible response (5268 across 5/5 runs) |
+| grafbase | 0.53.5 | — | — | — | — | — | — | non-compatible response (268222 across 5/5 runs) |
 
 
 ### Details
 
 <details>
-  <summary>Summary for: fusion-fed-aot-11 (HotChocolate subgraphs) (16.8.2)</summary>
+  <summary>Summary for: fusion-fed-net-11 (HotChocolate subgraphs) (16.8.2)</summary>
 
   **K6 Output**
 
@@ -43,70 +43,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 934089      ✗ 0     
-     data_received..................: 27 GB   450 MB/s
-     data_sent......................: 375 MB  6.2 MB/s
-     http_req_blocked...............: avg=78.12µs  min=751ns    med=2.04µs  max=140.78ms p(90)=3.46µs   p(95)=4.48µs   p(99.9)=34.41ms 
-     http_req_connecting............: avg=74.72µs  min=0s       med=0s      max=140.7ms  p(90)=0s       p(95)=0s       p(99.9)=34.28ms 
-     http_req_duration..............: avg=42.64ms  min=598.34µs med=36.64ms max=271.27ms p(90)=86.64ms  p(95)=107.81ms p(99.9)=163.24ms
-       { expected_response:true }...: avg=42.64ms  min=598.34µs med=36.64ms max=271.27ms p(90)=86.64ms  p(95)=107.81ms p(99.9)=163.24ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 312363
-     http_req_receiving.............: avg=361.01µs min=24.19µs  med=52.4µs  max=148.47ms p(90)=191.76µs p(95)=322.75µs p(99.9)=46.46ms 
-     http_req_sending...............: avg=171.95µs min=4.02µs   med=8.45µs  max=167.8ms  p(90)=15.36µs  p(95)=103.63µs p(99.9)=31.49ms 
+     checks.........................: 100.00% ✓ 939846      ✗ 0     
+     data_received..................: 28 GB   453 MB/s
+     data_sent......................: 378 MB  6.2 MB/s
+     http_req_blocked...............: avg=72.41µs  min=791ns    med=2.08µs  max=153.22ms p(90)=3.55µs   p(95)=4.54µs   p(99.9)=28.57ms 
+     http_req_connecting............: avg=68.49µs  min=0s       med=0s      max=153.15ms p(90)=0s       p(95)=0s       p(99.9)=27.4ms  
+     http_req_duration..............: avg=42.54ms  min=570.82µs med=36.5ms  max=284.28ms p(90)=87.28ms  p(95)=108.17ms p(99.9)=164.16ms
+       { expected_response:true }...: avg=42.54ms  min=570.82µs med=36.5ms  max=284.28ms p(90)=87.28ms  p(95)=108.17ms p(99.9)=164.16ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 314282
+     http_req_receiving.............: avg=365.7µs  min=25.48µs  med=52.03µs max=146.34ms p(90)=187.52µs p(95)=321.08µs p(99.9)=47.61ms 
+     http_req_sending...............: avg=174.73µs min=3.86µs   med=8.42µs  max=181.02ms p(90)=15.59µs  p(95)=104.78µs p(99.9)=32.11ms 
      http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=42.11ms  min=554.25µs med=36.21ms max=270.18ms p(90)=85.36ms  p(95)=106.54ms p(99.9)=160.15ms
-     http_reqs......................: 312363  5139.832892/s
-     iteration_duration.............: avg=45.74ms  min=927.82µs med=38ms    max=328.59ms p(90)=96.12ms  p(95)=119.44ms p(99.9)=203.99ms
-     iterations.....................: 311363  5123.378213/s
-     success_rate...................: 100.00% ✓ 311363      ✗ 0     
-     vus............................: 91      min=50        max=499 
-     vus_max........................: 500     min=500       max=500
-```
-
-
-  **Performance Overview**
-
-
-  **no-image-available**
-
-
-
-  **HTTP Overview**
-
-
-  **no-image-available**
-
-
-</details>
-
-<details>
-  <summary>Summary for: fusion-aot-11 (HotChocolate subgraphs) (16.8.2)</summary>
-
-  **K6 Output**
-
-
-```
-✓ response code was 200
-     ✓ no graphql errors
-     ✓ valid response structure
-
-     checks.........................: 100.00% ✓ 919230      ✗ 0     
-     data_received..................: 27 GB   443 MB/s
-     data_sent......................: 369 MB  6.1 MB/s
-     http_req_blocked...............: avg=73.04µs  min=811ns    med=2.09µs  max=143.3ms  p(90)=3.62µs   p(95)=4.68µs   p(99.9)=27.41ms 
-     http_req_connecting............: avg=69.76µs  min=0s       med=0s      max=143.23ms p(90)=0s       p(95)=0s       p(99.9)=26.66ms 
-     http_req_duration..............: avg=44.05ms  min=598.16µs med=37.98ms max=450.76ms p(90)=90.67ms  p(95)=111.89ms p(99.9)=167.24ms
-       { expected_response:true }...: avg=44.05ms  min=598.16µs med=37.98ms max=450.76ms p(90)=90.67ms  p(95)=111.89ms p(99.9)=167.24ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 307410
-     http_req_receiving.............: avg=365.36µs min=22.1µs   med=51.52µs max=347.75ms p(90)=192.88µs p(95)=327.1µs  p(99.9)=48.44ms 
-     http_req_sending...............: avg=162.88µs min=3.98µs   med=8.62µs  max=332.12ms p(90)=15.46µs  p(95)=104.95µs p(99.9)=28.89ms 
-     http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=43.52ms  min=555.3µs  med=37.6ms  max=250.71ms p(90)=89.47ms  p(95)=110.62ms p(99.9)=162.6ms 
-     http_reqs......................: 307410  5059.785456/s
-     iteration_duration.............: avg=46.48ms  min=929.25µs med=38.89ms max=454.05ms p(90)=97.48ms  p(95)=120.62ms p(99.9)=203.97ms
-     iterations.....................: 306410  5043.326051/s
-     success_rate...................: 100.00% ✓ 306410      ✗ 0     
-     vus............................: 91      min=50        max=500 
+     http_req_waiting...............: avg=42ms     min=531.66µs med=36.08ms max=284.07ms p(90)=86.07ms  p(95)=106.56ms p(99.9)=158.56ms
+     http_reqs......................: 314282  5173.488224/s
+     iteration_duration.............: avg=45.46ms  min=906.4µs  med=37.83ms max=315.81ms p(90)=95.57ms  p(95)=119.07ms p(99.9)=206.4ms 
+     iterations.....................: 313282  5157.026931/s
+     success_rate...................: 100.00% ✓ 313282      ✗ 0     
+     vus............................: 91      min=50        max=497 
      vus_max........................: 500     min=500       max=500
 ```
 
@@ -137,70 +90,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 913065      ✗ 0     
-     data_received..................: 27 GB   440 MB/s
-     data_sent......................: 367 MB  6.0 MB/s
-     http_req_blocked...............: avg=79.3µs   min=932ns    med=2.59µs  max=160.29ms p(90)=3.95µs   p(95)=5.02µs   p(99.9)=29.45ms 
-     http_req_connecting............: avg=74.94µs  min=0s       med=0s      max=160.19ms p(90)=0s       p(95)=0s       p(99.9)=28.8ms  
-     http_req_duration..............: avg=43.94ms  min=573.86µs med=37.42ms max=297.6ms  p(90)=90.38ms  p(95)=111.98ms p(99.9)=166.49ms
-       { expected_response:true }...: avg=43.94ms  min=573.86µs med=37.42ms max=297.6ms  p(90)=90.38ms  p(95)=111.98ms p(99.9)=166.49ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 305355
-     http_req_receiving.............: avg=386.38µs min=25.53µs  med=53.67µs max=163.98ms p(90)=196.66µs p(95)=331.39µs p(99.9)=53.2ms  
-     http_req_sending...............: avg=175.61µs min=3.81µs   med=9.09µs  max=151.02ms p(90)=15.73µs  p(95)=107.61µs p(99.9)=30.84ms 
+     checks.........................: 100.00% ✓ 936831      ✗ 0     
+     data_received..................: 27 GB   451 MB/s
+     data_sent......................: 376 MB  6.2 MB/s
+     http_req_blocked...............: avg=73.13µs  min=822ns    med=2.07µs  max=155.16ms p(90)=3.5µs    p(95)=4.48µs   p(99.9)=27.56ms 
+     http_req_connecting............: avg=70.08µs  min=0s       med=0s      max=155.08ms p(90)=0s       p(95)=0s       p(99.9)=27.41ms 
+     http_req_duration..............: avg=42.78ms  min=563.8µs  med=36.8ms  max=298.15ms p(90)=87.81ms  p(95)=108.66ms p(99.9)=163.21ms
+       { expected_response:true }...: avg=42.78ms  min=563.8µs  med=36.8ms  max=298.15ms p(90)=87.81ms  p(95)=108.66ms p(99.9)=163.21ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 313277
+     http_req_receiving.............: avg=352.18µs min=25.22µs  med=51.78µs max=162.78ms p(90)=185.58µs p(95)=319.7µs  p(99.9)=46.56ms 
+     http_req_sending...............: avg=165.55µs min=3.96µs   med=8.42µs  max=225.22ms p(90)=14.96µs  p(95)=103.51µs p(99.9)=29.94ms 
      http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=43.38ms  min=538.74µs med=37.01ms max=297.41ms p(90)=89.09ms  p(95)=110.45ms p(99.9)=161.01ms
-     http_reqs......................: 305355  5025.701638/s
-     iteration_duration.............: avg=46.79ms  min=824.01µs med=38.71ms max=339.09ms p(90)=98.88ms  p(95)=122.37ms p(99.9)=198.64ms
-     iterations.....................: 304355  5009.243085/s
-     success_rate...................: 100.00% ✓ 304355      ✗ 0     
-     vus............................: 91      min=50        max=498 
-     vus_max........................: 500     min=500       max=500
-```
-
-
-  **Performance Overview**
-
-
-  **no-image-available**
-
-
-
-  **HTTP Overview**
-
-
-  **no-image-available**
-
-
-</details>
-
-<details>
-  <summary>Summary for: fusion-fed-net-11 (HotChocolate subgraphs) (16.8.2)</summary>
-
-  **K6 Output**
-
-
-```
-✓ response code was 200
-     ✓ no graphql errors
-     ✓ valid response structure
-
-     checks.........................: 100.00% ✓ 910770      ✗ 0     
-     data_received..................: 27 GB   439 MB/s
-     data_sent......................: 366 MB  6.0 MB/s
-     http_req_blocked...............: avg=79.03µs  min=962ns    med=2.54µs  max=179.22ms p(90)=3.91µs   p(95)=4.96µs   p(99.9)=31.14ms 
-     http_req_connecting............: avg=74.19µs  min=0s       med=0s      max=150.65ms p(90)=0s       p(95)=0s       p(99.9)=30.66ms 
-     http_req_duration..............: avg=43.76ms  min=571.3µs  med=37.76ms max=308.38ms p(90)=90.03ms  p(95)=111.95ms p(99.9)=169.13ms
-       { expected_response:true }...: avg=43.76ms  min=571.3µs  med=37.76ms max=308.38ms p(90)=90.03ms  p(95)=111.95ms p(99.9)=169.13ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 304590
-     http_req_receiving.............: avg=387.96µs min=25.1µs   med=53.55µs max=190.06ms p(90)=202.05µs p(95)=341.03µs p(99.9)=51.99ms 
-     http_req_sending...............: avg=174.89µs min=3.82µs   med=9.1µs   max=180.59ms p(90)=16.29µs  p(95)=110.48µs p(99.9)=31.68ms 
-     http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=43.19ms  min=536.54µs med=37.33ms max=292.4ms  p(90)=88.7ms   p(95)=110.44ms p(99.9)=162.55ms
-     http_reqs......................: 304590  5012.479288/s
-     iteration_duration.............: avg=46.91ms  min=864.09µs med=39.15ms max=373.75ms p(90)=98.45ms  p(95)=122.54ms p(99.9)=214.49ms
-     iterations.....................: 303590  4996.022807/s
-     success_rate...................: 100.00% ✓ 303590      ✗ 0     
-     vus............................: 92      min=50        max=499 
+     http_req_waiting...............: avg=42.26ms  min=530.18µs med=36.41ms max=296.17ms p(90)=86.61ms  p(95)=107.27ms p(99.9)=157.86ms
+     http_reqs......................: 313277  5155.987338/s
+     iteration_duration.............: avg=45.6ms   min=871.5µs  med=37.95ms max=332.53ms p(90)=95.98ms  p(95)=119.79ms p(99.9)=198.44ms
+     iterations.....................: 312277  5139.5291/s
+     success_rate...................: 100.00% ✓ 312277      ✗ 0     
+     vus............................: 90      min=50        max=499 
      vus_max........................: 500     min=500       max=500
 ```
 
@@ -231,23 +137,117 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 908766      ✗ 0     
-     data_received..................: 27 GB   438 MB/s
-     data_sent......................: 365 MB  6.0 MB/s
-     http_req_blocked...............: avg=79.11µs  min=862ns    med=2.57µs  max=157.88ms p(90)=3.91µs   p(95)=4.96µs   p(99.9)=30.7ms  
-     http_req_connecting............: avg=75.32µs  min=0s       med=0s      max=157.84ms p(90)=0s       p(95)=0s       p(99.9)=30.45ms 
-     http_req_duration..............: avg=44.48ms  min=597.45µs med=38.29ms max=309.35ms p(90)=92.42ms  p(95)=112.98ms p(99.9)=166.92ms
-       { expected_response:true }...: avg=44.48ms  min=597.45µs med=38.29ms max=309.35ms p(90)=92.42ms  p(95)=112.98ms p(99.9)=166.92ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 303922
-     http_req_receiving.............: avg=374.35µs min=24.81µs  med=52.53µs max=140.97ms p(90)=201.62µs p(95)=341µs    p(99.9)=49.26ms 
-     http_req_sending...............: avg=175.05µs min=3.93µs   med=8.95µs  max=97ms     p(90)=15.96µs  p(95)=111.58µs p(99.9)=31.12ms 
+     checks.........................: 100.00% ✓ 926583      ✗ 0     
+     data_received..................: 27 GB   446 MB/s
+     data_sent......................: 372 MB  6.1 MB/s
+     http_req_blocked...............: avg=75.73µs  min=802ns    med=2.12µs  max=161.77ms p(90)=3.61µs   p(95)=4.67µs   p(99.9)=28.92ms 
+     http_req_connecting............: avg=72.44µs  min=0s       med=0s      max=161.71ms p(90)=0s       p(95)=0s       p(99.9)=28.49ms 
+     http_req_duration..............: avg=43.27ms  min=598.58µs med=37.18ms max=325.94ms p(90)=88.44ms  p(95)=110.52ms p(99.9)=165.85ms
+       { expected_response:true }...: avg=43.27ms  min=598.58µs med=37.18ms max=325.94ms p(90)=88.44ms  p(95)=110.52ms p(99.9)=165.85ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 309861
+     http_req_receiving.............: avg=373.1µs  min=24.35µs  med=51.33µs max=138.28ms p(90)=188.01µs p(95)=326.24µs p(99.9)=47.88ms 
+     http_req_sending...............: avg=168.14µs min=3.94µs   med=8.56µs  max=101.67ms p(90)=16.01µs  p(95)=106.5µs  p(99.9)=31.1ms  
      http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=43.93ms  min=560.41µs med=37.87ms max=247.25ms p(90)=91.14ms  p(95)=111.44ms p(99.9)=161.73ms
-     http_reqs......................: 303922  5000.719166/s
-     iteration_duration.............: avg=47.02ms  min=979.03µs med=39.39ms max=339.02ms p(90)=99.22ms  p(95)=121.67ms p(99.9)=206.49ms
-     iterations.....................: 302922  4984.26521/s
-     success_rate...................: 100.00% ✓ 302922      ✗ 0     
-     vus............................: 92      min=50        max=499 
+     http_req_waiting...............: avg=42.73ms  min=560.52µs med=36.77ms max=325.82ms p(90)=87.24ms  p(95)=109.03ms p(99.9)=160.66ms
+     http_reqs......................: 309861  5097.517929/s
+     iteration_duration.............: avg=46.11ms  min=889.08µs med=38.55ms max=357.71ms p(90)=96.85ms  p(95)=119.88ms p(99.9)=194.55ms
+     iterations.....................: 308861  5081.066946/s
+     success_rate...................: 100.00% ✓ 308861      ✗ 0     
+     vus............................: 92      min=50        max=500 
+     vus_max........................: 500     min=500       max=500
+```
+
+
+  **Performance Overview**
+
+
+  **no-image-available**
+
+
+
+  **HTTP Overview**
+
+
+  **no-image-available**
+
+
+</details>
+
+<details>
+  <summary>Summary for: fusion-aot-11 (HotChocolate subgraphs) (16.8.2)</summary>
+
+  **K6 Output**
+
+
+```
+✓ response code was 200
+     ✓ no graphql errors
+     ✓ valid response structure
+
+     checks.........................: 100.00% ✓ 912681      ✗ 0     
+     data_received..................: 27 GB   440 MB/s
+     data_sent......................: 367 MB  6.0 MB/s
+     http_req_blocked...............: avg=74.9µs   min=971ns    med=2.54µs  max=152.43ms p(90)=3.85µs   p(95)=4.86µs   p(99.9)=28.44ms 
+     http_req_connecting............: avg=71.09µs  min=0s       med=0s      max=152.39ms p(90)=0s       p(95)=0s       p(99.9)=27.81ms 
+     http_req_duration..............: avg=43.87ms  min=571.86µs med=37.51ms max=336.06ms p(90)=89.8ms   p(95)=112.46ms p(99.9)=170.63ms
+       { expected_response:true }...: avg=43.87ms  min=571.86µs med=37.51ms max=336.06ms p(90)=89.8ms   p(95)=112.46ms p(99.9)=170.63ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 305227
+     http_req_receiving.............: avg=369.85µs min=23.04µs  med=52.24µs max=135.81ms p(90)=199.46µs p(95)=341.02µs p(99.9)=51.32ms 
+     http_req_sending...............: avg=172.65µs min=3.92µs   med=8.85µs  max=188.11ms p(90)=15.77µs  p(95)=111.01µs p(99.9)=30.77ms 
+     http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
+     http_req_waiting...............: avg=43.33ms  min=536.41µs med=37.1ms  max=335.59ms p(90)=88.46ms  p(95)=110.99ms p(99.9)=165.43ms
+     http_reqs......................: 305227  5024.671367/s
+     iteration_duration.............: avg=46.81ms  min=930.51µs med=38.8ms  max=345.11ms p(90)=98.45ms  p(95)=123.59ms p(99.9)=210.26ms
+     iterations.....................: 304227  5008.209287/s
+     success_rate...................: 100.00% ✓ 304227      ✗ 0     
+     vus............................: 91      min=50        max=499 
+     vus_max........................: 500     min=500       max=500
+```
+
+
+  **Performance Overview**
+
+
+  **no-image-available**
+
+
+
+  **HTTP Overview**
+
+
+  **no-image-available**
+
+
+</details>
+
+<details>
+  <summary>Summary for: fusion-fed-aot-11 (HotChocolate subgraphs) (16.8.2)</summary>
+
+  **K6 Output**
+
+
+```
+✓ response code was 200
+     ✓ no graphql errors
+     ✓ valid response structure
+
+     checks.........................: 100.00% ✓ 906225      ✗ 0     
+     data_received..................: 27 GB   436 MB/s
+     data_sent......................: 364 MB  6.0 MB/s
+     http_req_blocked...............: avg=78.03µs  min=801ns    med=2.48µs  max=146.85ms p(90)=3.9µs    p(95)=4.95µs   p(99.9)=31.55ms 
+     http_req_connecting............: avg=73.81µs  min=0s       med=0s      max=146.75ms p(90)=0s       p(95)=0s       p(99.9)=31.29ms 
+     http_req_duration..............: avg=44.37ms  min=604.74µs med=38.04ms max=324.79ms p(90)=91.01ms  p(95)=113.75ms p(99.9)=176.59ms
+       { expected_response:true }...: avg=44.37ms  min=604.74µs med=38.04ms max=324.79ms p(90)=91.01ms  p(95)=113.75ms p(99.9)=176.59ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 303075
+     http_req_receiving.............: avg=436.51µs min=23.31µs  med=53.69µs max=156.06ms p(90)=207.72µs p(95)=342.59µs p(99.9)=57.85ms 
+     http_req_sending...............: avg=172.95µs min=4.03µs   med=8.96µs  max=223.68ms p(90)=15.86µs  p(95)=110.43µs p(99.9)=31.46ms 
+     http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
+     http_req_waiting...............: avg=43.76ms  min=562.1µs  med=37.6ms  max=316.85ms p(90)=89.67ms  p(95)=112.14ms p(99.9)=163.66ms
+     http_reqs......................: 303075  4986.667028/s
+     iteration_duration.............: avg=47.15ms  min=968.3µs  med=39.33ms max=360.15ms p(90)=99.2ms   p(95)=124.23ms p(99.9)=205.38ms
+     iterations.....................: 302075  4970.213454/s
+     success_rate...................: 100.00% ✓ 302075      ✗ 0     
+     vus............................: 92      min=50        max=500 
      vus_max........................: 500     min=500       max=500
 ```
 
@@ -278,23 +278,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 901212      ✗ 0     
-     data_received..................: 26 GB   434 MB/s
-     data_sent......................: 362 MB  6.0 MB/s
-     http_req_blocked...............: avg=79.85µs  min=952ns    med=2.56µs  max=156.75ms p(90)=3.96µs   p(95)=5.06µs   p(99.9)=31.2ms  
-     http_req_connecting............: avg=75.72µs  min=0s       med=0s      max=150.1ms  p(90)=0s       p(95)=0s       p(99.9)=31.07ms 
-     http_req_duration..............: avg=44.44ms  min=597.56µs med=38.12ms max=308.37ms p(90)=90.87ms  p(95)=113.48ms p(99.9)=170.41ms
-       { expected_response:true }...: avg=44.44ms  min=597.56µs med=38.12ms max=308.37ms p(90)=90.87ms  p(95)=113.48ms p(99.9)=170.41ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 301404
-     http_req_receiving.............: avg=382.75µs min=25.02µs  med=53.34µs max=150.27ms p(90)=200.92µs p(95)=341.24µs p(99.9)=50.98ms 
-     http_req_sending...............: avg=175.73µs min=3.97µs   med=9.09µs  max=187.33ms p(90)=16.19µs  p(95)=110.57µs p(99.9)=32.19ms 
+     checks.........................: 100.00% ✓ 904797      ✗ 0     
+     data_received..................: 27 GB   436 MB/s
+     data_sent......................: 364 MB  6.0 MB/s
+     http_req_blocked...............: avg=76.2µs   min=942ns    med=2.62µs  max=155.73ms p(90)=3.98µs   p(95)=5.03µs   p(99.9)=28.94ms 
+     http_req_connecting............: avg=72.68µs  min=0s       med=0s      max=155.58ms p(90)=0s       p(95)=0s       p(99.9)=27.95ms 
+     http_req_duration..............: avg=44.19ms  min=588.23µs med=37.58ms max=293.27ms p(90)=92.22ms  p(95)=114.36ms p(99.9)=167.69ms
+       { expected_response:true }...: avg=44.19ms  min=588.23µs med=37.58ms max=293.27ms p(90)=92.22ms  p(95)=114.36ms p(99.9)=167.69ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 302599
+     http_req_receiving.............: avg=368.53µs min=23.61µs  med=52.39µs max=151.95ms p(90)=203.1µs  p(95)=337.97µs p(99.9)=49.46ms 
+     http_req_sending...............: avg=171.18µs min=4µs      med=9.1µs   max=205.11ms p(90)=15.9µs   p(95)=109.24µs p(99.9)=30.54ms 
      http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=43.88ms  min=557.53µs med=37.69ms max=307.64ms p(90)=89.55ms  p(95)=111.91ms p(99.9)=165.34ms
-     http_reqs......................: 301404  4960.456559/s
-     iteration_duration.............: avg=47.41ms  min=910.8µs  med=39.53ms max=340.87ms p(90)=98.79ms  p(95)=124.12ms p(99.9)=206.28ms
-     iterations.....................: 300404  4943.998727/s
-     success_rate...................: 100.00% ✓ 300404      ✗ 0     
-     vus............................: 91      min=50        max=500 
+     http_req_waiting...............: avg=43.65ms  min=548.21µs med=37.16ms max=292.64ms p(90)=90.93ms  p(95)=112.98ms p(99.9)=163.65ms
+     http_reqs......................: 302599  4980.61955/s
+     iteration_duration.............: avg=47.22ms  min=979.79µs med=39.05ms max=334.87ms p(90)=100.94ms p(95)=124.77ms p(99.9)=208.42ms
+     iterations.....................: 301599  4964.160078/s
+     success_rate...................: 100.00% ✓ 301599      ✗ 0     
+     vus............................: 91      min=50        max=498 
      vus_max........................: 500     min=500       max=500
 ```
 
@@ -325,23 +325,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 858741      ✗ 0     
-     data_received..................: 25 GB   413 MB/s
-     data_sent......................: 345 MB  5.7 MB/s
-     http_req_blocked...............: avg=73.18µs  min=992ns    med=2.67µs  max=139.77ms p(90)=4.23µs   p(95)=5.35µs   p(99.9)=28.37ms 
-     http_req_connecting............: avg=69.79µs  min=0s       med=0s      max=139.57ms p(90)=0s       p(95)=0s       p(99.9)=28.26ms 
-     http_req_duration..............: avg=47.68ms  min=616.47µs med=39.79ms max=300.96ms p(90)=99.97ms  p(95)=126.36ms p(99.9)=195.14ms
-       { expected_response:true }...: avg=47.68ms  min=616.47µs med=39.79ms max=300.96ms p(90)=99.97ms  p(95)=126.36ms p(99.9)=195.14ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 287247
-     http_req_receiving.............: avg=392.1µs  min=24.7µs   med=53.13µs max=152.09ms p(90)=220.64µs p(95)=382.99µs p(99.9)=52.89ms 
-     http_req_sending...............: avg=170.31µs min=3.96µs   med=9.41µs  max=258.57ms p(90)=17.72µs  p(95)=121.92µs p(99.9)=31.3ms  
+     checks.........................: 100.00% ✓ 881820      ✗ 0     
+     data_received..................: 26 GB   424 MB/s
+     data_sent......................: 354 MB  5.8 MB/s
+     http_req_blocked...............: avg=68.16µs  min=811ns    med=2.12µs  max=131.6ms  p(90)=3.68µs   p(95)=4.73µs   p(99.9)=28.05ms 
+     http_req_connecting............: avg=64.5µs   min=0s       med=0s      max=131.47ms p(90)=0s       p(95)=0s       p(99.9)=26.89ms 
+     http_req_duration..............: avg=46.18ms  min=623.72µs med=38.91ms max=277.75ms p(90)=97.03ms  p(95)=120.44ms p(99.9)=180.01ms
+       { expected_response:true }...: avg=46.18ms  min=623.72µs med=38.91ms max=277.75ms p(90)=97.03ms  p(95)=120.44ms p(99.9)=180.01ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 294940
+     http_req_receiving.............: avg=331.08µs min=25.1µs   med=51.86µs max=125.92ms p(90)=192.81µs p(95)=353.46µs p(99.9)=44.21ms 
+     http_req_sending...............: avg=165.38µs min=3.9µs    med=8.85µs  max=247.43ms p(90)=16.33µs  p(95)=113.43µs p(99.9)=30.67ms 
      http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=47.11ms  min=573.98µs med=39.41ms max=300.55ms p(90)=98.53ms  p(95)=124.91ms p(99.9)=186.82ms
-     http_reqs......................: 287247  4722.581678/s
-     iteration_duration.............: avg=49.76ms  min=980.29µs med=40.89ms max=387.44ms p(90)=105.3ms  p(95)=133.02ms p(99.9)=215.06ms
-     iterations.....................: 286247  4706.140839/s
-     success_rate...................: 100.00% ✓ 286247      ✗ 0     
-     vus............................: 94      min=50        max=500 
+     http_req_waiting...............: avg=45.69ms  min=580.95µs med=38.57ms max=277.58ms p(90)=95.94ms  p(95)=119.12ms p(99.9)=174.88ms
+     http_reqs......................: 294940  4850.679338/s
+     iteration_duration.............: avg=48.46ms  min=1.06ms   med=39.99ms max=337.2ms  p(90)=103.11ms p(95)=128.58ms p(99.9)=211.74ms
+     iterations.....................: 293940  4834.233012/s
+     success_rate...................: 100.00% ✓ 293940      ✗ 0     
+     vus............................: 93      min=50        max=500 
      vus_max........................: 500     min=500       max=500
 ```
 
@@ -362,7 +362,7 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
 </details>
 
 <details>
-  <summary>Summary for: hive-router-nightly (HotChocolate subgraphs) (v0.6.0-nightly.5a497df9)</summary>
+  <summary>Summary for: hive-router-nightly (HotChocolate subgraphs) (v0.6.1-nightly.9a66ed4a)</summary>
 
   **K6 Output**
 
@@ -372,22 +372,22 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 838239      ✗ 0     
-     data_received..................: 25 GB   403 MB/s
-     data_sent......................: 337 MB  5.5 MB/s
-     http_req_blocked...............: avg=74.97µs  min=922ns    med=2.64µs  max=148.16ms p(90)=4.28µs   p(95)=5.55µs   p(99.9)=28ms    
-     http_req_connecting............: avg=71.33µs  min=0s       med=0s      max=148.07ms p(90)=0s       p(95)=0s       p(99.9)=27.62ms 
-     http_req_duration..............: avg=48.78ms  min=689.08µs med=41.21ms max=330.36ms p(90)=102.21ms p(95)=126.5ms  p(99.9)=183.92ms
-       { expected_response:true }...: avg=48.78ms  min=689.08µs med=41.21ms max=330.36ms p(90)=102.21ms p(95)=126.5ms  p(99.9)=183.92ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 280413
-     http_req_receiving.............: avg=369.98µs min=25.7µs   med=55.65µs max=168.47ms p(90)=218µs    p(95)=381.57µs p(99.9)=47.58ms 
-     http_req_sending...............: avg=168.44µs min=3.99µs   med=9.15µs  max=166.67ms p(90)=17.78µs  p(95)=123.18µs p(99.9)=31ms    
+     checks.........................: 100.00% ✓ 855354      ✗ 0     
+     data_received..................: 25 GB   411 MB/s
+     data_sent......................: 344 MB  5.6 MB/s
+     http_req_blocked...............: avg=67.21µs  min=802ns    med=2.16µs  max=151.82ms p(90)=3.85µs   p(95)=5.04µs   p(99.9)=25.61ms 
+     http_req_connecting............: avg=63.45µs  min=0s       med=0s      max=151.67ms p(90)=0s       p(95)=0s       p(99.9)=24.61ms 
+     http_req_duration..............: avg=47.93ms  min=715.1µs  med=40.47ms max=305.68ms p(90)=101.8ms  p(95)=126.23ms p(99.9)=178.44ms
+       { expected_response:true }...: avg=47.93ms  min=715.1µs  med=40.47ms max=305.68ms p(90)=101.8ms  p(95)=126.23ms p(99.9)=178.44ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 286118
+     http_req_receiving.............: avg=320.91µs min=24.28µs  med=52.52µs max=117.41ms p(90)=204.29µs p(95)=365.48µs p(99.9)=43.41ms 
+     http_req_sending...............: avg=145.69µs min=3.96µs   med=8.88µs  max=152.75ms p(90)=17.2µs   p(95)=117.28µs p(99.9)=27.01ms 
      http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=48.24ms  min=649.42µs med=40.85ms max=318.89ms p(90)=101ms    p(95)=125.18ms p(99.9)=177.44ms
-     http_reqs......................: 280413  4605.570736/s
-     iteration_duration.............: avg=50.98ms  min=1.21ms   med=42.12ms max=453.46ms p(90)=107.62ms p(95)=134.88ms p(99.9)=216.89ms
-     iterations.....................: 279413  4589.146495/s
-     success_rate...................: 100.00% ✓ 279413      ✗ 0     
+     http_req_waiting...............: avg=47.47ms  min=659.36µs med=40.16ms max=270.15ms p(90)=100.65ms p(95)=125.13ms p(99.9)=172.94ms
+     http_reqs......................: 286118  4698.306082/s
+     iteration_duration.............: avg=49.96ms  min=1.36ms   med=41.43ms max=374.73ms p(90)=106.47ms p(95)=132.31ms p(99.9)=214.98ms
+     iterations.....................: 285118  4681.885213/s
+     success_rate...................: 100.00% ✓ 285118      ✗ 0     
      vus............................: 52      min=0         max=499 
      vus_max........................: 500     min=500       max=500
 ```
@@ -419,22 +419,22 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 832212      ✗ 0     
-     data_received..................: 24 GB   400 MB/s
-     data_sent......................: 335 MB  5.5 MB/s
-     http_req_blocked...............: avg=78.15µs  min=951ns    med=2.6µs   max=145.27ms p(90)=4.23µs   p(95)=5.42µs   p(99.9)=29.75ms 
-     http_req_connecting............: avg=74.12µs  min=0s       med=0s      max=143.96ms p(90)=0s       p(95)=0s       p(99.9)=29.48ms 
-     http_req_duration..............: avg=49.37ms  min=698.64µs med=41.38ms max=264.39ms p(90)=105.38ms p(95)=130.83ms p(99.9)=181.81ms
-       { expected_response:true }...: avg=49.37ms  min=698.64µs med=41.38ms max=264.39ms p(90)=105.38ms p(95)=130.83ms p(99.9)=181.81ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 278404
-     http_req_receiving.............: avg=337.03µs min=23.96µs  med=54.59µs max=128.23ms p(90)=214.14µs p(95)=387.9µs  p(99.9)=44.62ms 
-     http_req_sending...............: avg=160.03µs min=4.17µs   med=9.06µs  max=133.44ms p(90)=17.49µs  p(95)=124.39µs p(99.9)=28.62ms 
+     checks.........................: 100.00% ✓ 837867      ✗ 0     
+     data_received..................: 25 GB   403 MB/s
+     data_sent......................: 337 MB  5.5 MB/s
+     http_req_blocked...............: avg=76.11µs  min=932ns    med=2.65µs  max=148.55ms p(90)=4.27µs   p(95)=5.54µs   p(99.9)=29.72ms 
+     http_req_connecting............: avg=72.19µs  min=0s       med=0s      max=124.06ms p(90)=0s       p(95)=0s       p(99.9)=28.93ms 
+     http_req_duration..............: avg=48.86ms  min=693.87µs med=41.57ms max=313.45ms p(90)=102.62ms p(95)=126.92ms p(99.9)=180.35ms
+       { expected_response:true }...: avg=48.86ms  min=693.87µs med=41.57ms max=313.45ms p(90)=102.62ms p(95)=126.92ms p(99.9)=180.35ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 280289
+     http_req_receiving.............: avg=371.52µs min=24.62µs  med=56.08µs max=148.76ms p(90)=216.43µs p(95)=381.42µs p(99.9)=49.15ms 
+     http_req_sending...............: avg=164.83µs min=4.06µs   med=9.16µs  max=191.01ms p(90)=17.73µs  p(95)=123.82µs p(99.9)=29.94ms 
      http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=48.88ms  min=654.44µs med=41.05ms max=264.31ms p(90)=104.13ms p(95)=129.53ms p(99.9)=177.2ms 
-     http_reqs......................: 278404  4572.680595/s
-     iteration_duration.............: avg=51.35ms  min=1.29ms   med=42.34ms max=368.36ms p(90)=109.79ms p(95)=136.99ms p(99.9)=212.82ms
-     iterations.....................: 277404  4556.255973/s
-     success_rate...................: 100.00% ✓ 277404      ✗ 0     
+     http_req_waiting...............: avg=48.32ms  min=656.13µs med=41.2ms  max=301.65ms p(90)=101.35ms p(95)=125.59ms p(99.9)=176.45ms
+     http_reqs......................: 280289  4603.343611/s
+     iteration_duration.............: avg=51ms     min=1.2ms    med=42.39ms max=346.21ms p(90)=107.45ms p(95)=134.87ms p(99.9)=218.82ms
+     iterations.....................: 279289  4586.920049/s
+     success_rate...................: 100.00% ✓ 279289      ✗ 0     
      vus............................: 52      min=0         max=499 
      vus_max........................: 500     min=500       max=500
 ```
@@ -466,23 +466,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 326328      ✗ 0     
-     data_received..................: 9.6 GB  155 MB/s
-     data_sent......................: 132 MB  2.1 MB/s
-     http_req_blocked...............: avg=5.93µs   min=841ns   med=2.61µs   max=18.06ms  p(90)=4.6µs    p(95)=5.77µs   p(99.9)=389.34µs
-     http_req_connecting............: avg=2.63µs   min=0s      med=0s       max=17.86ms  p(90)=0s       p(95)=0s       p(99.9)=273.18µs
-     http_req_duration..............: avg=129.8ms  min=1.57ms  med=107.6ms  max=802.08ms p(90)=267.41ms p(95)=318.16ms p(99.9)=578.79ms
-       { expected_response:true }...: avg=129.8ms  min=1.57ms  med=107.6ms  max=802.08ms p(90)=267.41ms p(95)=318.16ms p(99.9)=578.79ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 109776
-     http_req_receiving.............: avg=83.6µs   min=27.48µs med=58.2µs   max=124.71ms p(90)=102.14µs p(95)=134.64µs p(99.9)=2.51ms  
-     http_req_sending...............: avg=43.35µs  min=4.81µs  med=11.42µs  max=288.37ms p(90)=19.16µs  p(95)=25.93µs  p(99.9)=4.95ms  
+     checks.........................: 100.00% ✓ 297447      ✗ 0     
+     data_received..................: 8.8 GB  141 MB/s
+     data_sent......................: 120 MB  1.9 MB/s
+     http_req_blocked...............: avg=5.38µs   min=932ns   med=2.6µs    max=13.08ms  p(90)=4.38µs   p(95)=5.35µs   p(99.9)=252.72µs
+     http_req_connecting............: avg=2.17µs   min=0s      med=0s       max=13.01ms  p(90)=0s       p(95)=0s       p(99.9)=185µs   
+     http_req_duration..............: avg=142.33ms min=1.52ms  med=117.48ms max=688.16ms p(90)=296.75ms p(95)=344.68ms p(99.9)=533.78ms
+       { expected_response:true }...: avg=142.33ms min=1.52ms  med=117.48ms max=688.16ms p(90)=296.75ms p(95)=344.68ms p(99.9)=533.78ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 100149
+     http_req_receiving.............: avg=75.2µs   min=24.89µs med=57.2µs   max=34.97ms  p(90)=93.44µs  p(95)=111.31µs p(99.9)=1.93ms  
+     http_req_sending...............: avg=33.81µs  min=4.52µs  med=11.15µs  max=131.7ms  p(90)=17.06µs  p(95)=21.13µs  p(99.9)=3.95ms  
      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=129.67ms min=1.52ms  med=107.47ms max=802.01ms p(90)=267.26ms p(95)=317.98ms p(99.9)=578.71ms
-     http_reqs......................: 109776  1773.019605/s
-     iteration_duration.............: avg=131.24ms min=4.99ms  med=109.06ms max=802.34ms p(90)=268.41ms p(95)=319.27ms p(99.9)=579.06ms
-     iterations.....................: 108776  1756.868355/s
-     success_rate...................: 100.00% ✓ 108776      ✗ 0     
-     vus............................: 53      min=0         max=499 
+     http_req_waiting...............: avg=142.22ms min=1.48ms  med=117.37ms max=688.11ms p(90)=296.65ms p(95)=344.56ms p(99.9)=533.61ms
+     http_reqs......................: 100149  1615.688987/s
+     iteration_duration.............: avg=143.99ms min=5.8ms   med=119.54ms max=688.35ms p(90)=297.86ms p(95)=345.71ms p(99.9)=534.39ms
+     iterations.....................: 99149   1599.556135/s
+     success_rate...................: 100.00% ✓ 99149       ✗ 0     
+     vus............................: 56      min=0         max=498 
      vus_max........................: 500     min=500       max=500
 ```
 
@@ -513,23 +513,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 258795      ✗ 0    
-     data_received..................: 7.6 GB  123 MB/s
+     checks.........................: 100.00% ✓ 258204      ✗ 0    
+     data_received..................: 7.6 GB  122 MB/s
      data_sent......................: 105 MB  1.7 MB/s
-     http_req_blocked...............: avg=5.12µs   min=891ns   med=2.27µs   max=31.45ms  p(90)=3.94µs   p(95)=4.89µs   p(99.9)=216.18µs
-     http_req_connecting............: avg=2.22µs   min=0s      med=0s       max=31.4ms   p(90)=0s       p(95)=0s       p(99.9)=155.26µs
-     http_req_duration..............: avg=163.43ms min=1.8ms   med=163.15ms max=459.06ms p(90)=308.69ms p(95)=330.53ms p(99.9)=394.21ms
-       { expected_response:true }...: avg=163.43ms min=1.8ms   med=163.15ms max=459.06ms p(90)=308.69ms p(95)=330.53ms p(99.9)=394.21ms
-     http_req_failed................: 0.00%   ✓ 0           ✗ 87265
-     http_req_receiving.............: avg=77.21µs  min=26.76µs med=59.68µs  max=180.12ms p(90)=95.99µs  p(95)=110.88µs p(99.9)=1.12ms  
-     http_req_sending...............: avg=30.54µs  min=4.7µs   med=10.4µs   max=89.29ms  p(90)=16.78µs  p(95)=20.42µs  p(99.9)=3.97ms  
+     http_req_blocked...............: avg=5µs      min=942ns   med=2.18µs   max=15.92ms  p(90)=3.79µs   p(95)=4.71µs   p(99.9)=215.26µs
+     http_req_connecting............: avg=2.14µs   min=0s      med=0s       max=15.87ms  p(90)=0s       p(95)=0s       p(99.9)=160.34µs
+     http_req_duration..............: avg=163.78ms min=1.8ms   med=163.95ms max=460.77ms p(90)=308.96ms p(95)=329.56ms p(99.9)=396.71ms
+       { expected_response:true }...: avg=163.78ms min=1.8ms   med=163.95ms max=460.77ms p(90)=308.96ms p(95)=329.56ms p(99.9)=396.71ms
+     http_req_failed................: 0.00%   ✓ 0           ✗ 87068
+     http_req_receiving.............: avg=71.45µs  min=25.82µs med=57.85µs  max=24.19ms  p(90)=93.61µs  p(95)=107.84µs p(99.9)=1.35ms  
+     http_req_sending...............: avg=29.16µs  min=4.76µs  med=10.28µs  max=186.25ms p(90)=16.79µs  p(95)=20.37µs  p(99.9)=3.06ms  
      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=163.33ms min=1.71ms  med=163.02ms max=458.61ms p(90)=308.59ms p(95)=330.44ms p(99.9)=394.13ms
-     http_reqs......................: 87265   1402.661504/s
-     iteration_duration.............: avg=165.55ms min=3.82ms  med=165.46ms max=459.27ms p(90)=309.45ms p(95)=330.99ms p(99.9)=394.5ms 
-     iterations.....................: 86265   1386.587918/s
-     success_rate...................: 100.00% ✓ 86265       ✗ 0    
-     vus............................: 66      min=0         max=496
+     http_req_waiting...............: avg=163.68ms min=1.74ms  med=163.85ms max=460.64ms p(90)=308.86ms p(95)=329.47ms p(99.9)=396.64ms
+     http_reqs......................: 87068   1399.294944/s
+     iteration_duration.............: avg=165.91ms min=5.21ms  med=166.33ms max=461.06ms p(90)=309.62ms p(95)=330.08ms p(99.9)=397.32ms
+     iterations.....................: 86068   1383.223655/s
+     success_rate...................: 100.00% ✓ 86068       ✗ 0    
+     vus............................: 67      min=0         max=496
      vus_max........................: 500     min=500       max=500
 ```
 
@@ -560,23 +560,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 182127     ✗ 0    
-     data_received..................: 5.4 GB  86 MB/s
-     data_sent......................: 74 MB   1.2 MB/s
-     http_req_blocked...............: avg=6.35µs   min=942ns   med=2.31µs   max=20.65ms  p(90)=3.96µs   p(95)=4.82µs   p(99.9)=520.38µs
-     http_req_connecting............: avg=3.33µs   min=0s      med=0s       max=20.54ms  p(90)=0s       p(95)=0s       p(99.9)=481.65µs
-     http_req_duration..............: avg=231.54ms min=2.12ms  med=219.45ms max=1.08s    p(90)=445.36ms p(95)=490.02ms p(99.9)=688.16ms
-       { expected_response:true }...: avg=231.54ms min=2.12ms  med=219.45ms max=1.08s    p(90)=445.36ms p(95)=490.02ms p(99.9)=688.16ms
-     http_req_failed................: 0.00%   ✓ 0          ✗ 61709
-     http_req_receiving.............: avg=72.37µs  min=26.3µs  med=54.65µs  max=116.87ms p(90)=90.73µs  p(95)=104.62µs p(99.9)=1.7ms   
-     http_req_sending...............: avg=27.56µs  min=4.62µs  med=10.35µs  max=142.99ms p(90)=17.76µs  p(95)=20.43µs  p(99.9)=2.95ms  
+     checks.........................: 100.00% ✓ 179277     ✗ 0    
+     data_received..................: 5.3 GB  85 MB/s
+     data_sent......................: 73 MB   1.2 MB/s
+     http_req_blocked...............: avg=6.42µs   min=1.06µs  med=2.7µs    max=13.86ms  p(90)=4.37µs   p(95)=5.37µs   p(99.9)=557.85µs
+     http_req_connecting............: avg=2.84µs   min=0s      med=0s       max=13.39ms  p(90)=0s       p(95)=0s       p(99.9)=460.76µs
+     http_req_duration..............: avg=235.07ms min=2.12ms  med=221.5ms  max=954.32ms p(90)=449.02ms p(95)=491.95ms p(99.9)=688.95ms
+       { expected_response:true }...: avg=235.07ms min=2.12ms  med=221.5ms  max=954.32ms p(90)=449.02ms p(95)=491.95ms p(99.9)=688.95ms
+     http_req_failed................: 0.00%   ✓ 0          ✗ 60759
+     http_req_receiving.............: avg=74.14µs  min=27.02µs med=59.77µs  max=65.43ms  p(90)=94.2µs   p(95)=107.82µs p(99.9)=1.68ms  
+     http_req_sending...............: avg=26.1µs   min=5µs     med=12.12µs  max=32.2ms   p(90)=19.14µs  p(95)=21.81µs  p(99.9)=3.29ms  
      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s      
-     http_req_waiting...............: avg=231.44ms min=2.07ms  med=219.33ms max=1.08s    p(90)=445.28ms p(95)=489.87ms p(99.9)=688.02ms
-     http_reqs......................: 61709   984.142405/s
-     iteration_duration.............: avg=235.57ms min=12.12ms med=224.65ms max=1.08s    p(90)=446.55ms p(95)=491.09ms p(99.9)=691.54ms
-     iterations.....................: 60709   968.194287/s
-     success_rate...................: 100.00% ✓ 60709      ✗ 0    
-     vus............................: 88      min=0        max=500
+     http_req_waiting...............: avg=234.97ms min=2.07ms  med=221.42ms max=954.21ms p(90)=448.89ms p(95)=491.77ms p(99.9)=688.86ms
+     http_reqs......................: 60759   967.953771/s
+     iteration_duration.............: avg=239.25ms min=15.22ms med=226.13ms max=954.59ms p(90)=450.45ms p(95)=492.93ms p(99.9)=692.31ms
+     iterations.....................: 59759   952.022735/s
+     success_rate...................: 100.00% ✓ 59759      ✗ 0    
+     vus............................: 93      min=0        max=500
      vus_max........................: 500     min=500      max=500
 ```
 
@@ -607,23 +607,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 63222      ✗ 0    
+     checks.........................: 100.00% ✓ 63633      ✗ 0    
      data_received..................: 1.9 GB  29 MB/s
-     data_sent......................: 27 MB   398 kB/s
-     http_req_blocked...............: avg=11.39µs  min=1.12µs  med=2.84µs   max=12.77ms p(90)=4.62µs   p(95)=5.79µs   p(99.9)=1.85ms
-     http_req_connecting............: avg=7.29µs   min=0s      med=0s       max=12.71ms p(90)=0s       p(95)=0s       p(99.9)=1.83ms
-     http_req_duration..............: avg=654.29ms min=5.15ms  med=602.75ms max=2.99s   p(90)=1.3s     p(95)=1.42s    p(99.9)=2.37s 
-       { expected_response:true }...: avg=654.29ms min=5.15ms  med=602.75ms max=2.99s   p(90)=1.3s     p(95)=1.42s    p(99.9)=2.37s 
-     http_req_failed................: 0.00%   ✓ 0          ✗ 22074
-     http_req_receiving.............: avg=105.68µs min=34.04µs med=80.42µs  max=93.77ms p(90)=118.57µs p(95)=134.59µs p(99.9)=1.06ms
-     http_req_sending...............: avg=26.9µs   min=5.41µs  med=14.74µs  max=78.07ms p(90)=20.83µs  p(95)=23.71µs  p(99.9)=2.04ms
-     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s      p(90)=0s       p(95)=0s       p(99.9)=0s    
-     http_req_waiting...............: avg=654.15ms min=5.08ms  med=602.45ms max=2.99s   p(90)=1.3s     p(95)=1.42s    p(99.9)=2.37s 
-     http_reqs......................: 22074   331.770026/s
-     iteration_duration.............: avg=685.46ms min=22.99ms med=643.08ms max=2.99s   p(90)=1.31s    p(95)=1.43s    p(99.9)=2.38s 
-     iterations.....................: 21074   316.740126/s
-     success_rate...................: 100.00% ✓ 21074      ✗ 0    
-     vus............................: 79      min=0        max=500
+     data_sent......................: 27 MB   401 kB/s
+     http_req_blocked...............: avg=11.53µs  min=931ns   med=3µs      max=9.18ms   p(90)=4.71µs  p(95)=5.94µs   p(99.9)=1.94ms
+     http_req_connecting............: avg=7.27µs   min=0s      med=0s       max=9.12ms   p(90)=0s      p(95)=0s       p(99.9)=1.92ms
+     http_req_duration..............: avg=650.36ms min=5.05ms  med=608.83ms max=4.27s    p(90)=1.27s   p(95)=1.41s    p(99.9)=2.53s 
+       { expected_response:true }...: avg=650.36ms min=5.05ms  med=608.83ms max=4.27s    p(90)=1.27s   p(95)=1.41s    p(99.9)=2.53s 
+     http_req_failed................: 0.00%   ✓ 0          ✗ 22211
+     http_req_receiving.............: avg=96.76µs  min=32µs    med=81.62µs  max=134.28ms p(90)=118.5µs p(95)=134.66µs p(99.9)=1.04ms
+     http_req_sending...............: avg=39.48µs  min=5.31µs  med=15.33µs  max=143.4ms  p(90)=21.36µs p(95)=24.21µs  p(99.9)=2.57ms
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s      p(95)=0s       p(99.9)=0s    
+     http_req_waiting...............: avg=650.23ms min=4.99ms  med=608.75ms max=4.27s    p(90)=1.27s   p(95)=1.41s    p(99.9)=2.53s 
+     http_reqs......................: 22211   334.380127/s
+     iteration_duration.............: avg=681.16ms min=23.14ms med=648.17ms max=4.28s    p(90)=1.28s   p(95)=1.42s    p(99.9)=2.53s 
+     iterations.....................: 21211   319.325419/s
+     success_rate...................: 100.00% ✓ 21211      ✗ 0    
+     vus............................: 76      min=0        max=499
      vus_max........................: 500     min=500      max=500
 ```
 
@@ -654,23 +654,23 @@ This scenario is a burst stress test with peaks up to **500 VUs** over **60s**.
      ✓ no graphql errors
      ✓ valid response structure
 
-     checks.........................: 100.00% ✓ 47730      ✗ 0    
-     data_received..................: 1.5 GB  22 MB/s
-     data_sent......................: 20 MB   297 kB/s
-     http_req_blocked...............: avg=14.63µs  min=1.21µs  med=3.45µs   max=12.13ms  p(90)=5.23µs   p(95)=6.55µs   p(99.9)=2.09ms
-     http_req_connecting............: avg=9.47µs   min=0s      med=0s       max=11.86ms  p(90)=0s       p(95)=0s       p(99.9)=2.07ms
-     http_req_duration..............: avg=857.69ms min=7.43ms  med=781.69ms max=3.52s    p(90)=1.73s    p(95)=1.87s    p(99.9)=2.63s 
-       { expected_response:true }...: avg=857.69ms min=7.43ms  med=781.69ms max=3.52s    p(90)=1.73s    p(95)=1.87s    p(99.9)=2.63s 
-     http_req_failed................: 0.00%   ✓ 0          ✗ 16910
-     http_req_receiving.............: avg=103.9µs  min=34.77µs med=87.64µs  max=86.97ms  p(90)=126.53µs p(95)=143.75µs p(99.9)=1.08ms
-     http_req_sending...............: avg=46.74µs  min=5.58µs  med=17.33µs  max=110.25ms p(90)=22.84µs  p(95)=26.7µs   p(99.9)=2.73ms
+     checks.........................: 100.00% ✓ 46926      ✗ 0    
+     data_received..................: 1.5 GB  21 MB/s
+     data_sent......................: 20 MB   292 kB/s
+     http_req_blocked...............: avg=15.11µs  min=1.29µs  med=3.59µs   max=15.99ms  p(90)=5.44µs   p(95)=7.03µs   p(99.9)=2.09ms
+     http_req_connecting............: avg=9.82µs   min=0s      med=0s       max=15.92ms  p(90)=0s       p(95)=0s       p(99.9)=2.07ms
+     http_req_duration..............: avg=872.05ms min=7.61ms  med=792.17ms max=2.81s    p(90)=1.78s    p(95)=1.88s    p(99.9)=2.51s 
+       { expected_response:true }...: avg=872.05ms min=7.61ms  med=792.17ms max=2.81s    p(90)=1.78s    p(95)=1.88s    p(99.9)=2.51s 
+     http_req_failed................: 0.00%   ✓ 0          ✗ 16642
+     http_req_receiving.............: avg=110.86µs min=35.32µs med=87.81µs  max=173.21ms p(90)=124.92µs p(95)=140.81µs p(99.9)=1.16ms
+     http_req_sending...............: avg=30.26µs  min=5.87µs  med=16.8µs   max=44.7ms   p(90)=22.51µs  p(95)=25.84µs  p(99.9)=3.11ms
      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s       p(99.9)=0s    
-     http_req_waiting...............: avg=857.54ms min=7.35ms  med=781.56ms max=3.52s    p(90)=1.73s    p(95)=1.87s    p(99.9)=2.63s 
-     http_reqs......................: 16910   247.660891/s
-     iteration_duration.............: avg=911.66ms min=30.6ms  med=837.83ms max=3.53s    p(90)=1.74s    p(95)=1.87s    p(99.9)=2.64s 
-     iterations.....................: 15910   233.015066/s
-     success_rate...................: 100.00% ✓ 15910      ✗ 0    
-     vus............................: 70      min=0        max=498
+     http_req_waiting...............: avg=871.91ms min=7.48ms  med=792.06ms max=2.81s    p(90)=1.78s    p(95)=1.88s    p(99.9)=2.51s 
+     http_reqs......................: 16642   243.109772/s
+     iteration_duration.............: avg=927.81ms min=29.87ms med=879.32ms max=2.82s    p(90)=1.79s    p(95)=1.9s     p(99.9)=2.52s 
+     iterations.....................: 15642   228.501565/s
+     success_rate...................: 100.00% ✓ 15642      ✗ 0    
+     vus............................: 78      min=0        max=500
      vus_max........................: 500     min=500      max=500
 ```
 
