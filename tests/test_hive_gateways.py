@@ -156,8 +156,6 @@ class HiveGatewaySmokeTests(unittest.TestCase):
                 else:
                     command = [shutil.which("node"), "node_modules/@graphql-hive/gateway/dist/bin.js",
                                "supergraph", str(supergraph), "--port", str(port)]
-                    if name == "hive-gateway":
-                        command.append("--jit")
                     environment = dict(os.environ, NODE_ENV="production")
                 process = subprocess.Popen(command, cwd=directory, env=environment,
                                            stdout=log, stderr=subprocess.STDOUT)
