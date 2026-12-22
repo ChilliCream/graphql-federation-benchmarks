@@ -5,13 +5,13 @@ set -Eeuo pipefail
 # install.sh — Build the feddi Gateway (https://feddi.dev / feddi-dev/feddi-gateway)
 #
 # feddi Gateway is a JVM-native GraphQL federation gateway built on
-# GraphQL Java. This script builds the distribution from source, pinned to a specific
-# commit for reproducibility:
+# GraphQL Java. This script builds the distribution of the latest
+# feddi release from source:
 #
 #   1. Bundle a JDK 25 into ./.jdk (feddi Gateway requires Java 25+). Bundling — rather
 #      than relying on a system JDK — keeps the runtime reproducible and lets the
 #      built artifact travel for prebuilt-gateway runs (start.sh prefers ./.jdk).
-#   2. Clone feddi-gateway at the pinned commit into ./source.
+#   2. Clone feddi-gateway at the release tag's commit into ./source.
 #   3. Build the distribution ZIP (./gradlew :app:feddiGatewayDistZip) and extract
 #      it to ./dist (./dist/feddi-gateway/bin/feddi-gateway + app.jar).
 #   4. Assemble ./subgraphs.zip from ./subgraph-config (uploaded by start.sh).
@@ -22,9 +22,23 @@ set -Eeuo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 FEDDI_GATEWAY_REPO="https://github.com/feddi-dev/feddi-gateway.git"
-# feddi release (calver, YYYY-MM-DD-HHMM) and the commit of its release/<version> tag.
-FEDDI_GATEWAY_VERSION="2026-11-22-1912"
-FEDDI_GATEWAY_REF="ba7e5984203b9a7c48cda98b0037eb958d06e0f2"  # pinned for reproducibility
+
+# Every feddi release (calver, YYYY-MM-DD-HHMM) is tagged release/<version> on GitHub.
+# Build the newest one, or the one named by BENCH_GATEWAY_VERSION.
+RELEASES="$(git ls-remote --tags --refs "$FEDDI_GATEWAY_REPO" 'release/*' \
+  | sed -nE 's|^([0-9a-f]{40})[[:space:]]+refs/tags/release/([0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{4})$|\2 \1|p' \
+  | sort)"
+if [[ -n "${BENCH_GATEWAY_VERSION:-}" ]]; then
+  RELEASE="$(awk -v version="$BENCH_GATEWAY_VERSION" '$1 == version' <<<"$RELEASES")"
+else
+  RELEASE="$(tail -n1 <<<"$RELEASES")"
+fi
+if [[ -z "$RELEASE" ]]; then
+  echo "ERROR: no feddi release tag found for '${BENCH_GATEWAY_VERSION:-latest}' in $FEDDI_GATEWAY_REPO"
+  exit 1
+fi
+read -r FEDDI_GATEWAY_VERSION FEDDI_GATEWAY_REF <<<"$RELEASE"
+echo "feddi release: $FEDDI_GATEWAY_VERSION ($FEDDI_GATEWAY_REF)"
 
 JDK_DIR="$SCRIPT_DIR/.jdk"
 SOURCE_DIR="$SCRIPT_DIR/source"
@@ -84,7 +98,7 @@ fi
 export JAVA_HOME="$JAVA_HOME_LOCAL"
 export PATH="$JAVA_HOME/bin:$PATH"
 
-# --- 2. Clone feddi-gateway at the pinned commit -----------------------------
+# --- 2. Clone feddi-gateway at the release commit ----------------------------
 
 if [[ -d "$SOURCE_DIR/.git" ]] && \
    [[ "$(git -C "$SOURCE_DIR" rev-parse HEAD 2>/dev/null || true)" == "$FEDDI_GATEWAY_REF" ]]; then
