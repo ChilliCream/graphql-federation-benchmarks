@@ -5,13 +5,14 @@ set -Eeuo pipefail
 # install.sh — Build the feddi Gateway (https://feddi.dev / feddi-dev/feddi-gateway)
 #
 # feddi Gateway is a JVM-native GraphQL federation gateway built on
-# GraphQL Java. This script builds the distribution from source, pinned to a specific
-# commit for reproducibility:
+# GraphQL Java. This script builds the distribution from source: a release
+# pinned to a specific commit (feddi-gateway), or the head of the main branch
+# (BENCH_GATEWAY_CHANNEL=preview, feddi-gateway-nightly):
 #
 #   1. Bundle a JDK 25 into ./.jdk (feddi Gateway requires Java 25+). Bundling — rather
 #      than relying on a system JDK — keeps the runtime reproducible and lets the
 #      built artifact travel for prebuilt-gateway runs (start.sh prefers ./.jdk).
-#   2. Clone feddi-gateway at the pinned commit into ./source.
+#   2. Clone feddi-gateway at that commit into ./source.
 #   3. Build the distribution ZIP (./gradlew :app:feddiGatewayDistZip) and extract
 #      it to ./dist (./dist/feddi-gateway/bin/feddi-gateway + app.jar).
 #   4. Assemble ./subgraphs.zip from ./subgraph-config (uploaded by start.sh).
@@ -25,6 +26,19 @@ FEDDI_GATEWAY_REPO="https://github.com/feddi-dev/feddi-gateway.git"
 # feddi release (calver, YYYY-MM-DD-HHMM) and the commit of its release/<version> tag.
 FEDDI_GATEWAY_VERSION="2026-11-22-1912"
 FEDDI_GATEWAY_REF="ba7e5984203b9a7c48cda98b0037eb958d06e0f2"  # pinned for reproducibility
+
+CHANNEL="${BENCH_GATEWAY_CHANNEL:-stable}"
+case "$CHANNEL" in
+  stable) ;;
+  preview)
+    FEDDI_GATEWAY_REF="$(git ls-remote "$FEDDI_GATEWAY_REPO" refs/heads/main | cut -f1)"
+    if [[ -z "$FEDDI_GATEWAY_REF" ]]; then
+      echo "ERROR: could not resolve the head of main in $FEDDI_GATEWAY_REPO"
+      exit 1
+    fi
+    ;;
+  *) echo "ERROR: unknown BENCH_GATEWAY_CHANNEL='$CHANNEL' (expected 'stable' or 'preview')"; exit 1 ;;
+esac
 
 JDK_DIR="$SCRIPT_DIR/.jdk"
 SOURCE_DIR="$SCRIPT_DIR/source"
@@ -84,7 +98,7 @@ fi
 export JAVA_HOME="$JAVA_HOME_LOCAL"
 export PATH="$JAVA_HOME/bin:$PATH"
 
-# --- 2. Clone feddi-gateway at the pinned commit -----------------------------
+# --- 2. Clone feddi-gateway at the selected commit ---------------------------
 
 if [[ -d "$SOURCE_DIR/.git" ]] && \
    [[ "$(git -C "$SOURCE_DIR" rev-parse HEAD 2>/dev/null || true)" == "$FEDDI_GATEWAY_REF" ]]; then
@@ -96,6 +110,11 @@ else
   git -C "$SOURCE_DIR" remote add origin "$FEDDI_GATEWAY_REPO"
   git -C "$SOURCE_DIR" fetch -q --depth 1 origin "$FEDDI_GATEWAY_REF"
   git -C "$SOURCE_DIR" checkout -q FETCH_HEAD
+fi
+
+if [[ "$CHANNEL" == "preview" ]]; then
+  # Same calver as the releases, from the commit time (UTC), plus the commit.
+  FEDDI_GATEWAY_VERSION="$(TZ=UTC git -C "$SOURCE_DIR" log -1 --date=format-local:%Y-%m-%d-%H%M --format=%cd)-nightly.${FEDDI_GATEWAY_REF:0:8}"
 fi
 
 # --- 3. Build + extract the distribution -------------------------------------
