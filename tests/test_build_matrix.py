@@ -624,6 +624,7 @@ class ConfigTests(unittest.TestCase):
             {
                 "apollo-router-nightly": "Apollo Router Nightly",
                 "hive-router-nightly": "Hive Router Nightly",
+                "feddi-gateway-nightly": "feddi-gateway Nightly",
                 "fusion-nightly-net-11": "Fusion Nightly",
                 "fusion-nightly-aot-11": "Fusion Nightly",
                 "fusion-nightly-fed-net-11": "Fusion Nightly",
